@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    
+    <!-- تحسين محركات البحث SEO -->
+    <meta name="description" content="تواصل مع Loving Homes Dog Hotel في هونغ كونغ - للاستفسار عن حجز فندقي، تبني كلاب، خدمات الرعاية، أو أي استفسار آخر. فريقنا جاهز لمساعدتك.">
+    <meta name="keywords" content="اتصل بنا, فندق كلاب هونغ كونغ, Loving Homes, استفسار, حجز فندق كلاب, رقم هاتف, عنوان, بريد إلكتروني">
+    <meta name="author" content="Loving Homes Dog Hotel">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#8B5A2B">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="تواصل مع Loving Homes - فندق الكلاب في هونغ كونغ">
+    <meta property="og:description" content="نحن هنا للإجابة عن جميع استفساراتك حول خدماتنا الفندقية للكلاب">
+    <meta property="og:image" content="images/logo.png">
+    <meta property="og:url" content="https://www.lovinghomes.hk/contact">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="تواصل مع Loving Homes">
+    <meta name="twitter:description" content="فريقنا جاهز لمساعدتك">
+    <meta name="twitter:image" content="images/logo.png">
+    
+    <title>تواصل معنا - Loving Homes Dog Hotel | فندق الكلاب في هونغ كونغ</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .contact-info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .contact-info-card {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(74, 74, 74, 0.1);
+            border: 1px solid #E0E0E0;
+            transition: all 0.3s ease;
+            text-align: center;
+            height: 100%;
+            will-change: transform;
+        }
+        
+        .contact-info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(139, 90, 43, 0.2);
+        }
+        
+        .contact-info-card h3 {
+            color: #8B5A2B;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .contact-info-card p {
+            color: #4A4A4A;
+            margin: 0.5rem 0;
+            line-height: 1.6;
+        }
+        
+        .contact-form-section {
+            padding: 2rem 5%;
+            background-color: #F5F5F5;
+        }
+        
+        .contact-form {
+            max-width: 600px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: #FFFFFF;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(74, 74, 74, 0.1);
+            border: 1px solid #E0E0E0;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+            color: #4A4A4A;
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #D0D0D0;
+            border-radius: 5px;
+            font-family: inherit;
+            background-color: #F9F9F9;
+            color: #4A4A4A;
+            transition: all 0.3s ease;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #8B5A2B;
+            box-shadow: 0 0 5px rgba(139, 90, 43, 0.2);
+            background-color: #FFFFFF;
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .btn-submit {
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            border: none;
+            padding: 1rem 2rem;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-submit:hover {
+            background-color: #C19A6B;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(139, 90, 43, 0.3);
+        }
+        
+        .social-section {
+            padding: 2rem 5%;
+            text-align: center;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .social-link {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background-color: #F5F5F5;
+            color: #4A4A4A;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            border: 1px solid #C19A6B;
+            font-weight: 500;
+        }
+        
+        .social-link:hover {
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(139, 90, 43, 0.2);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        
+        .section-title h2 {
+            color: #8B5A2B;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(to right, #8B5A2B, #C19A6B);
+            -webkit-transform: translateX(50%);
+            -moz-transform: translateX(50%);
+        }
+        
+        .emergency-note {
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            padding: 1rem;
+            border-radius: 5px;
+            text-align: center;
+            margin-top: 1rem;
+        }
+        
+        .emergency-note p {
+            margin: 0;
+            font-size: 1.1rem;
+            color: #F8F4EC;
+        }
+        
+        .emergency-note strong {
+            font-size: 1.3rem;
+        }
+        
+        @media (max-width: 768px) {
+            .contact-info-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            
+            .contact-info-card {
+                padding: 1.5rem;
+            }
+            
+            .contact-form {
+                padding: 1.5rem;
+                margin: 1rem auto;
+            }
+            
+            .social-link {
+                padding: 0.6rem 1rem;
+                font-size: 0.9rem;
+            }
+            
+            .section-title::after {
+                width: 60px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .contact-info-card h3 {
+                font-size: 1.2rem;
+            }
+            
+            .btn-submit {
+                font-size: 1rem;
+            }
+            
+            .emergency-note p {
+                font-size: 1rem;
+            }
+            
+            .emergency-note strong {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.webp" alt="شعار Loving Homes Dog Hotel" loading="eager" width="50" height="50" decoding="async">
+            <span>Loving Homes Dog Hotel</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="adopt.html">تبني كلاب</a></li>
+            <li><a href="available-dogs.html">الكلاب المتاحة</a></li>
+            <li><a href="care.html">العناية بالكلاب</a></li>
+            <li><a href="nutrition-tips.html">نصائح التغذية</a></li>
+            <li><a href="training.html">التدريب</a></li>
+            <li><a href="services.html">الخدمات</a></li>
+            <li><a href="contact.html" class="active">تواصل معنا</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>تواصل مع Loving Homes</h1>
+        <p>نحن هنا للإجابة عن جميع استفساراتك حول خدماتنا الفندقية للكلاب</p>
+    </section>
+
+    <!-- بطاقات معلومات التواصل -->
+    <section style="padding: 3rem 5%;">
+        <div class="section-title">
+            <h2>معلومات التواصل</h2>
+        </div>
+        <div class="contact-info-grid">
+            <!-- العنوان -->
+            <div class="contact-info-card">
+                <h3>العنوان</h3>
+                <p>حي كولون، هونغ كونغ</p>
+                <p>مبنى 123، الطابق 5</p>
+                <p>بجوار حديقة كولون المركزية</p>
+            </div>
+            
+            <!-- الهاتف -->
+            <div class="contact-info-card">
+                <h3>الهاتف</h3>
+                <p>الاستقبال: +852 1234 5678</p>
+                <p>الطوارئ: +852 8765 4321</p>
+                <p>واتساب: +852 5678 1234</p>
+            </div>
+            
+            <!-- البريد الإلكتروني -->
+            <div class="contact-info-card">
+                <h3>البريد الإلكتروني</h3>
+                <p>info@lovinghomes.hk</p>
+                <p>booking@lovinghomes.hk</p>
+                <p>support@lovinghomes.hk</p>
+            </div>
+            
+            <!-- ساعات العمل -->
+            <div class="contact-info-card">
+                <h3>ساعات العمل</h3>
+                <p>السبت - الخميس: 9 صباحاً - 8 مساءً</p>
+                <p>الجمعة: 2 ظهراً - 8 مساءً</p>
+                <p>الطوارئ: 24 ساعة</p>
+            </div>
+        </div>
+        
+        <!-- ملاحظة الطوارئ -->
+        <div class="emergency-note">
+            <p>🚨 للطوارئ على مدار الساعة: <strong>+852 8765 4321</strong></p>
+        </div>
+    </section>
+
+    <!-- نموذج الاتصال -->
+    <section class="contact-form-section">
+        <div class="section-title">
+            <h2>أرسل لنا رسالة</h2>
+        </div>
+        <form class="contact-form" id="contactForm">
+            <div class="form-group">
+                <label for="name">الاسم الكامل:</label>
+                <input type="text" id="name" name="name" required placeholder="أدخل اسمك الكامل">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">البريد الإلكتروني:</label>
+                <input type="email" id="email" name="email" required placeholder="example@email.com">
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">رقم الهاتف:</label>
+                <input type="tel" id="phone" name="phone" placeholder="+852 XXXX XXXX">
+            </div>
+            
+            <div class="form-group">
+                <label for="subject">نوع الاستفسار:</label>
+                <select id="subject" name="subject">
+                    <option value="hotel">حجز فندقي</option>
+                    <option value="adopt">استفسار عن تبني</option>
+                    <option value="services">استفسار عن خدمات</option>
+                    <option value="complaint">شكوى أو اقتراح</option>
+                    <option value="other">أخرى</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">رسالتك:</label>
+                <textarea id="message" name="message" rows="5" required placeholder="اكتب رسالتك هنا..."></textarea>
+            </div>
+            
+            <button type="submit" class="btn-submit">إرسال الرسالة</button>
+        </form>
+    </section>
+
+    <!-- روابط التواصل الاجتماعي -->
+    <section class="social-section">
+        <div class="section-title">
+            <h2>تابعنا على وسائل التواصل</h2>
+        </div>
+        <div class="social-links">
+            <a href="#" class="social-link" target="_blank" rel="noopener noreferrer">فيسبوك</a>
+            <a href="#" class="social-link" target="_blank" rel="noopener noreferrer">إنستغرام</a>
+            <a href="#" class="social-link" target="_blank" rel="noopener noreferrer">تويتر</a>
+            <a href="#" class="social-link" target="_blank" rel="noopener noreferrer">يوتيوب</a>
+        </div>
+    </section>
+
+    <!-- خريطة موقع بسيطة (نصية) -->
+    <section style="padding: 2rem 5%; text-align: center; background-color: #F5F5F5;">
+        <p style="color: #4A4A4A;">📍 يمكنك زيارتنا في حي كولون - بالقرب من حديقة كولون المركزية</p>
+        <p style="color: #4A4A4A;">🚗 مواقف سيارات متوفرة للعملاء</p>
+    </section>
+
+    <!-- قائمة إمكانية الوصول المدمجة -->
+    <div class="accessibility-menu">
+        <button class="accessibility-toggle" id="accessibilityToggle" aria-label="قائمة إمكانية الوصول">
+            <span class="toggle-text">إمكانية الوصول</span>
+            <span class="toggle-arrow">▼</span>
+        </button>
+        
+        <div class="accessibility-options" id="accessibilityOptions">
+            <button class="accessibility-btn" id="highContrast" aria-label="تفعيل التباين العالي">
+                <span class="btn-text">تباين عالي</span>
+            </button>
+            <button class="accessibility-btn" id="increaseText" aria-label="تكبير النص">
+                <span class="btn-text">تكبير النص</span>
+            </button>
+            <button class="accessibility-btn" id="decreaseText" aria-label="تصغير النص">
+                <span class="btn-text">تصغير النص</span>
+            </button>
+            <button class="accessibility-btn" id="resetSettings" aria-label="إعادة ضبط الإعدادات">
+                <span class="btn-text">إعادة ضبط</span>
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Loving Homes Dog Hotel - جميع الحقوق محفوظة</p>
+        <p>هونغ كونغ | هاتف: +852 1234 5678 | البريد: info@lovinghomes.hk</p>
+    </footer>
+
+    <script src="main.js" defer></script>
+    <script>
+        // قائمة إمكانية الوصول (نفس الكود السابق)
+        (function() {
+            const toggle = document.getElementById('accessibilityToggle');
+            const options = document.getElementById('accessibilityOptions');
+            const highContrastBtn = document.getElementById('highContrast');
+            const increaseTextBtn = document.getElementById('increaseText');
+            const decreaseTextBtn = document.getElementById('decreaseText');
+            const resetBtn = document.getElementById('resetSettings');
+            
+            let textSize = 100;
+            
+            if (toggle) {
+                toggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    requestAnimationFrame(() => {
+                        options.classList.toggle('show');
+                        const arrow = this.querySelector('.toggle-arrow');
+                        arrow.innerHTML = options.classList.contains('show') ? '▲' : '▼';
+                    });
+                });
+            }
+            
+            document.addEventListener('click', function(event) {
+                if (options && options.classList.contains('show')) {
+                    if (!options.contains(event.target) && !toggle.contains(event.target)) {
+                        options.classList.remove('show');
+                        const arrow = toggle.querySelector('.toggle-arrow');
+                        arrow.innerHTML = '▼';
+                    }
+                }
+            });
+            
+            if (highContrastBtn) {
+                highContrastBtn.addEventListener('click', function() {
+                    document.body.classList.toggle('high-contrast');
+                    localStorage.setItem('highContrast', document.body.classList.contains('high-contrast'));
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (increaseTextBtn) {
+                increaseTextBtn.addEventListener('click', function() {
+                    if (textSize < 150) {
+                        textSize += 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (decreaseTextBtn) {
+                decreaseTextBtn.addEventListener('click', function() {
+                    if (textSize > 70) {
+                        textSize -= 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (resetBtn) {
+                resetBtn.addEventListener('click', function() {
+                    textSize = 100;
+                    document.documentElement.style.fontSize = '';
+                    document.body.classList.remove('high-contrast');
+                    localStorage.removeItem('highContrast');
+                    localStorage.removeItem('textSize');
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            function loadSavedSettings() {
+                if (localStorage.getItem('highContrast') === 'true') {
+                    document.body.classList.add('high-contrast');
+                }
+                
+                const savedTextSize = localStorage.getItem('textSize');
+                if (savedTextSize) {
+                    textSize = parseInt(savedTextSize);
+                    document.documentElement.style.fontSize = textSize + '%';
+                }
+            }
+            
+            window.addEventListener('load', loadSavedSettings);
+        })();
+
+        // التحقق من صحة نموذج الاتصال
+        document.getElementById('contactForm')?.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('تم إرسال رسالتك بنجاح! سنتواصل معك قريباً');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    
+    <!-- تحسين محركات البحث SEO -->
+    <meta name="description" content="دليل تدريب الكلاب في Loving Homes - نصائح وإرشادات لتدريب كلبك في هونغ كونغ. تعلم الأوامر الأساسية وحل المشاكل السلوكية.">
+    <meta name="keywords" content="تدريب كلاب, تعليم الكلاب, سلوك الكلاب, طاعة الكلاب, Loving Homes, مدرب كلاب هونغ كونغ">
+    <meta name="author" content="Loving Homes Dog Hotel">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#8B5A2B">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="تدريب الكلاب - Loving Homes هونغ كونغ">
+    <meta property="og:description" content="دليل شامل لتدريب كلبك: الأوامر الأساسية، نصائح ذهبية، وحلول للمشاكل الشائعة">
+    <meta property="og:image" content="images/logo.png">
+    <meta property="og:url" content="https://www.lovinghomes.hk/training">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="تدريب الكلاب">
+    <meta name="twitter:description" content="نصائح الخبراء لتدريب كلبك">
+    <meta name="twitter:image" content="images/logo.png">
+    
+    <title>تدريب الكلاب - Loving Homes Dog Hotel | دليل تدريب شامل</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .section-title h2 {
+            color: #8B5A2B;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(to right, #8B5A2B, #C19A6B);
+            width: 80px;
+            margin: 0 auto;
+        }
+        
+        .intro-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #4A4A4A;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .tip-card {
+            background-color: #F5F5F5;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-right: 4px solid #8B5A2B;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            height: 100%;
+            will-change: transform;
+        }
+        
+        .tip-card:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 15px rgba(139, 90, 43, 0.1);
+        }
+        
+        .tip-card h3 {
+            color: #8B5A2B;
+            margin-bottom: 0.5rem;
+        }
+        
+        .tip-card p {
+            color: #4A4A4A;
+            line-height: 1.6;
+        }
+        
+        .training-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .training-level {
+            background: #FFFFFF;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(74, 74, 74, 0.1);
+            border: 1px solid #E0E0E0;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            will-change: transform;
+        }
+        
+        .training-level:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(139, 90, 43, 0.15);
+        }
+        
+        .level-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            -webkit-border-radius: 20px;
+            -moz-border-radius: 20px;
+        }
+        
+        .training-level h3 {
+            color: #8B5A2B;
+            font-size: 1.5rem;
+            text-align: center;
+            margin: 0.5rem 0;
+        }
+        
+        .steps-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 1rem;
+        }
+        
+        .steps-list li {
+            margin-bottom: 0.8rem;
+            color: #4A4A4A;
+            line-height: 1.5;
+        }
+        
+        .table-container {
+            max-width: 600px;
+            margin: 2rem auto;
+            overflow-x: auto;
+        }
+        
+        .command-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #FFFFFF;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(74, 74, 74, 0.1);
+        }
+        
+        .command-table th {
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            padding: 1rem;
+            font-weight: bold;
+        }
+        
+        .command-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #E0E0E0;
+            color: #4A4A4A;
+        }
+        
+        .command-table tr:nth-child(even) {
+            background-color: #F9F9F9;
+        }
+        
+        .command-table tr:hover {
+            background-color: #F5F5F5;
+        }
+        
+        .problems-container {
+            display: grid;
+            gap: 1rem;
+            max-width: 800px;
+            margin: 2rem auto;
+        }
+        
+        .problem-solution {
+            background: #FFFFFF;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border: 1px solid #E0E0E0;
+            transition: all 0.3s ease;
+        }
+        
+        .problem-solution:hover {
+            border-color: #8B5A2B;
+            box-shadow: 0 5px 15px rgba(139, 90, 43, 0.1);
+        }
+        
+        .problem-solution h3 {
+            color: #8B5A2B;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+        
+        .problem-solution p {
+            color: #4A4A4A;
+            margin-right: 2rem;
+            line-height: 1.6;
+        }
+        
+        .problem-solution strong {
+            color: #8B5A2B;
+        }
+        
+        .centers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .training-center {
+            background: #F5F5F5;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #E0E0E0;
+            transition: all 0.3s ease;
+        }
+        
+        .training-center:hover {
+            background: #FFFFFF;
+            border-color: #8B5A2B;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(139, 90, 43, 0.1);
+        }
+        
+        .training-center h3 {
+            color: #8B5A2B;
+            margin-bottom: 0.5rem;
+        }
+        
+        .training-center p {
+            color: #4A4A4A;
+        }
+        
+        .training-center .phone {
+            color: #8B5A2B;
+            font-weight: bold;
+            margin: 0.5rem 0;
+        }
+        
+        .cta-section {
+            padding: 2rem 5%;
+            text-align: center;
+            background-color: #F5F5F5;
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            color: #4A4A4A;
+        }
+        
+        .cta-section strong {
+            color: #8B5A2B;
+            font-size: 1.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .training-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .intro-text {
+                font-size: 1rem;
+            }
+            
+            .cta-section p {
+                font-size: 1rem;
+            }
+            
+            .cta-section strong {
+                font-size: 1.2rem;
+            }
+            
+            .section-title h2::after {
+                width: 60px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .problem-solution p {
+                margin-right: 0;
+            }
+            
+            .training-level h3 {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.webp" alt="شعار Loving Homes Dog Hotel" loading="eager" width="50" height="50" decoding="async">
+            <span>Loving Homes Dog Hotel</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="adopt.html">تبني كلاب</a></li>
+            <li><a href="available-dogs.html">الكلاب المتاحة</a></li>
+            <li><a href="care.html">العناية بالكلاب</a></li>
+            <li><a href="nutrition-tips.html">نصائح التغذية</a></li>
+            <li><a href="training.html" class="active">التدريب</a></li>
+            <li><a href="services.html">الخدمات</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>تدريب الكلاب في Loving Homes</h1>
+        <p>دليل شامل لتدريب كلبك وتعزيز السلوك الإيجابي مع مدربينا المحترفين</p>
+    </section>
+
+    <!-- أساسيات التدريب -->
+    <section style="padding: 3rem 5%; background-color: #FFFFFF;">
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <h2 style="color: #8B5A2B;">أساسيات تدريب الكلاب</h2>
+            <p class="intro-text">التدريب الجيد يقوي العلاقة بينك وبين كلبك، ويجعله عضوًا مهذبًا في المجتمع. في Loving Homes، نقدم أفضل برامج التدريب لضمان سعادة كلبك وتوافقه مع أفراد العائلة.</p>
+        </div>
+    </section>
+
+    <!-- نصائح ذهبية للتدريب -->
+    <section style="padding: 3rem 5%; background-color: #F5F5F5;">
+        <div class="section-title">
+            <h2>نصائح ذهبية للتدريب</h2>
+        </div>
+        <div class="tips-grid">
+            <div class="tip-card">
+                <h3>جلسات قصيرة</h3>
+                <p>5-10 دقائق لكل جلسة تدريب، 2-3 مرات يومياً للحصول على أفضل نتائج</p>
+            </div>
+            <div class="tip-card">
+                <h3>استخدم المكافآت</h3>
+                <p>مكافآت صغيرة ولذيذة لتعزيز السلوك الجيد - يفضل مكافآت Loving Homes الطبيعية</p>
+            </div>
+            <div class="tip-card">
+                <h3>الاتساق مهم</h3>
+                <p>استخدم نفس الكلمات والإشارات دائماً مع جميع أفراد العائلة</p>
+            </div>
+            <div class="tip-card">
+                <h3>كن صبوراً</h3>
+                <p>التدريب يحتاج وقتاً، كل كلب يتعلم بسرعته الخاصة. لا تيأس واستمر في التشجيع</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- الأوامر الأساسية -->
+    <section style="padding: 3rem 5%; background-color: #FFFFFF;">
+        <div class="section-title">
+            <h2>الأوامر الأساسية</h2>
+        </div>
+        <div class="training-grid">
+            
+            <!-- الأمر 1: اجلس -->
+            <div class="training-level">
+                <span class="level-badge">المستوى 1</span>
+                <h3>اجلس (Sit)</h3>
+                <p style="color: #8B5A2B; font-weight: bold; margin: 1rem 0 0.5rem;">الخطوات:</p>
+                <ul class="steps-list">
+                    <li>أمسك مكافأة أمام أنف الكلب</li>
+                    <li>ارفع المكافأة ببطء فوق رأسه</li>
+                    <li>عندما يجلس، قل "اجلس" وأعطه المكافأة</li>
+                    <li>كرر عدة مرات يومياً</li>
+                </ul>
+            </div>
+            
+            <!-- الأمر 2: استلق -->
+            <div class="training-level">
+                <span class="level-badge">المستوى 1</span>
+                <h3>استلق (Down)</h3>
+                <p style="color: #8B5A2B; font-weight: bold; margin: 1rem 0 0.5rem;">الخطوات:</p>
+                <ul class="steps-list">
+                    <li>ابدأ مع كلبك في وضع الجلوس</li>
+                    <li>أنزل المكافأة إلى الأرض بين أقدامه</li>
+                    <li>عندما يستلقي، قل "استلق" وأعطه المكافأة</li>
+                    <li>كرر يومياً مع زيادة المدة</li>
+                </ul>
+            </div>
+            
+            <!-- الأمر 3: تعال -->
+            <div class="training-level">
+                <span class="level-badge">المستوى 1</span>
+                <h3>تعال (Come)</h3>
+                <p style="color: #8B5A2B; font-weight: bold; margin: 1rem 0 0.5rem;">الخطوات:</p>
+                <ul class="steps-list">
+                    <li>اجلس على الأرض مع مكافأة</li>
+                    <li>قل "تعال" بصوت مرح</li>
+                    <li>عندما يأتي، كافئه بحماس</li>
+                    <li>زد المسافة تدريجياً</li>
+                </ul>
+            </div>
+            
+            <!-- الأمر 4: انتظر -->
+            <div class="training-level">
+                <span class="level-badge">المستوى 2</span>
+                <h3>انتظر (Stay)</h3>
+                <p style="color: #8B5A2B; font-weight: bold; margin: 1rem 0 0.5rem;">الخطوات:</p>
+                <ul class="steps-list">
+                    <li>اجعل كلبك يجلس</li>
+                    <li>قل "انتظر" وارفع يدك</li>
+                    <li>تراجع خطوة للخلف</li>
+                    <li>عد وكافئه إذا بقي مكانه</li>
+                </ul>
+            </div>
+            
+            <!-- الأمر 5: اترك -->
+            <div class="training-level">
+                <span class="level-badge">المستوى 2</span>
+                <h3>اترك (Leave it)</h3>
+                <p style="color: #8B5A2B; font-weight: bold; margin: 1rem 0 0.5rem;">الخطوات:</p>
+                <ul class="steps-list">
+                    <li>ضع مكافأة في يد مغلقة</li>
+                    <li>عندما يتوقف عن محاولة أخذها، قل "اترك"</li>
+                    <li>افتح يدك وأعطه مكافأة مختلفة</li>
+                    <li>تدرب على أشياء حقيقية</li>
+                </ul>
+            </div>
+            
+            <!-- الأمر 6: بجانبي -->
+            <div class="training-level">
+                <span class="level-badge">المستوى 3</span>
+                <h3>بجانبي (Heel)</h3>
+                <p style="color: #8B5A2B; font-weight: bold; margin: 1rem 0 0.5rem;">الخطوات:</p>
+                <ul class="steps-list">
+                    <li>اجعل كلبك يجلس بجانبك</li>
+                    <li>قل "بجانبي" وابدأ المشي</li>
+                    <li>كافئه عندما يمشي بجانبك</li>
+                    <li>توقف إذا شد المقود</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- جدول التدريب -->
+    <section style="padding: 3rem 5%; background-color: #F5F5F5;">
+        <div class="section-title">
+            <h2>جدول تدريب مقترح</h2>
+        </div>
+        <div class="table-container">
+            <table class="command-table">
+                <thead>
+                    <tr>
+                        <th>اليوم</th>
+                        <th>التركيز</th>
+                        <th>المدة</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>السبت</td><td>اجلس واستلق</td><td>10 دقائق</td></tr>
+                    <tr><td>الأحد</td><td>تعال</td><td>10 دقائق</td></tr>
+                    <tr><td>الإثنين</td><td>مراجعة</td><td>5 دقائق</td></tr>
+                    <tr><td>الثلاثاء</td><td>انتظر</td><td>10 دقائق</td></tr>
+                    <tr><td>الأربعاء</td><td>اترك</td><td>10 دقائق</td></tr>
+                    <tr><td>الخميس</td><td>مراجعة</td><td>5 دقائق</td></tr>
+                    <tr><td>الجمعة</td><td>راحة</td><td>-</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p style="text-align: center; color: #6B6B6B; margin-top: 1rem;">* يمكن تعديل الجدول حسب احتياجات كلبك وسرعة تعلمه</p>
+    </section>
+
+    <!-- مشاكل شائعة وحلولها -->
+    <section style="padding: 3rem 5%; background-color: #FFFFFF;">
+        <div class="section-title">
+            <h2>مشاكل شائعة وحلولها</h2>
+        </div>
+        <div class="problems-container">
+            <div class="problem-solution">
+                <h3>القفز على الناس</h3>
+                <p><strong style="color: #8B5A2B;">الحل:</strong> تجاهل الكلب عندما يقفز، وكافئه عندما تكون أقدامه الأربعة على الأرض. اطلب من الزوار فعل الشيء نفسه.</p>
+            </div>
+            <div class="problem-solution">
+                <h3>النباح المفرط</h3>
+                <p><strong style="color: #8B5A2B;">الحل:</strong> حدد سبب النباح، وقدم بديلاً. دربه على أمر "هادئ" وكافئه عندما يتوقف عن النباح.</p>
+            </div>
+            <div class="problem-solution">
+                <h3>مضغ الأثاث</h3>
+                <p><strong style="color: #8B5A2B;">الحل:</strong> وفر ألعاب مضغ مناسبة من Loving Homes، واستخدم بخاخات طاردة طبيعية على الأثاث.</p>
+            </div>
+            <div class="problem-solution">
+                <h3>شد المقود أثناء المشي</h3>
+                <p><strong style="color: #8B5A2B;">الحل:</strong> توقف فوراً عندما يشد، واستمر فقط عندما يرخي المقود. كافئه على المشي بجانبك.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- مراكز تدريب في هونغ كونغ -->
+    <section style="padding: 3rem 5%; background-color: #F5F5F5;">
+        <div class="section-title">
+            <h2>مراكز تدريب Loving Homes</h2>
+        </div>
+        <div class="centers-grid">
+            <div class="training-center">
+                <h3>مركز كولون</h3>
+                <p>حي كولون - شارع الأمير إدوارد</p>
+                <p class="phone">+852 2345 6789</p>
+                <p>السبت - الخميس: 9 صباحاً - 8 مساءً</p>
+            </div>
+            <div class="training-center">
+                <h3>مركز جزيرة هونغ كونغ</h3>
+                <p>كوزواي باي - برج تايمز</p>
+                <p class="phone">+852 3456 7890</p>
+                <p>السبت - الخميس: 9 صباحاً - 8 مساءً</p>
+            </div>
+            <div class="training-center">
+                <h3>مركز تسوين وان</h3>
+                <p>تسوين وان - مجمع ديسكفري بارك</p>
+                <p class="phone">+852 4567 8901</p>
+                <p>السبت - الخميس: 9 صباحاً - 8 مساءً</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- دعوة للتواصل -->
+    <div class="cta-section">
+        <p>للاستفسار عن جلسات التدريب الفردية والجماعية: <strong>+852 1234 5678</strong></p>
+        <p style="font-size: 1rem; margin-top: 0.5rem;">أو تواصل معنا عبر البريد: <strong>training@lovinghomes.hk</strong></p>
+    </div>
+
+    <!-- قائمة إمكانية الوصول المدمجة -->
+    <div class="accessibility-menu">
+        <button class="accessibility-toggle" id="accessibilityToggle" aria-label="قائمة إمكانية الوصول">
+            <span class="toggle-text">إمكانية الوصول</span>
+            <span class="toggle-arrow">▼</span>
+        </button>
+        
+        <div class="accessibility-options" id="accessibilityOptions">
+            <button class="accessibility-btn" id="highContrast" aria-label="تفعيل التباين العالي">
+                <span class="btn-text">تباين عالي</span>
+            </button>
+            <button class="accessibility-btn" id="increaseText" aria-label="تكبير النص">
+                <span class="btn-text">تكبير النص</span>
+            </button>
+            <button class="accessibility-btn" id="decreaseText" aria-label="تصغير النص">
+                <span class="btn-text">تصغير النص</span>
+            </button>
+            <button class="accessibility-btn" id="resetSettings" aria-label="إعادة ضبط الإعدادات">
+                <span class="btn-text">إعادة ضبط</span>
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Loving Homes Dog Hotel - جميع الحقوق محفوظة</p>
+        <p>هونغ كونغ | هاتف: +852 1234 5678 | البريد: info@lovinghomes.hk</p>
+    </footer>
+    
+    <script src="main.js" defer></script>
+    <script>
+        // قائمة إمكانية الوصول (نفس الكود السابق)
+        (function() {
+            const toggle = document.getElementById('accessibilityToggle');
+            const options = document.getElementById('accessibilityOptions');
+            const highContrastBtn = document.getElementById('highContrast');
+            const increaseTextBtn = document.getElementById('increaseText');
+            const decreaseTextBtn = document.getElementById('decreaseText');
+            const resetBtn = document.getElementById('resetSettings');
+            
+            let textSize = 100;
+            
+            if (toggle) {
+                toggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    requestAnimationFrame(() => {
+                        options.classList.toggle('show');
+                        const arrow = this.querySelector('.toggle-arrow');
+                        arrow.innerHTML = options.classList.contains('show') ? '▲' : '▼';
+                    });
+                });
+            }
+            
+            document.addEventListener('click', function(event) {
+                if (options && options.classList.contains('show')) {
+                    if (!options.contains(event.target) && !toggle.contains(event.target)) {
+                        options.classList.remove('show');
+                        const arrow = toggle.querySelector('.toggle-arrow');
+                        arrow.innerHTML = '▼';
+                    }
+                }
+            });
+            
+            if (highContrastBtn) {
+                highContrastBtn.addEventListener('click', function() {
+                    document.body.classList.toggle('high-contrast');
+                    localStorage.setItem('highContrast', document.body.classList.contains('high-contrast'));
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (increaseTextBtn) {
+                increaseTextBtn.addEventListener('click', function() {
+                    if (textSize < 150) {
+                        textSize += 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (decreaseTextBtn) {
+                decreaseTextBtn.addEventListener('click', function() {
+                    if (textSize > 70) {
+                        textSize -= 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (resetBtn) {
+                resetBtn.addEventListener('click', function() {
+                    textSize = 100;
+                    document.documentElement.style.fontSize = '';
+                    document.body.classList.remove('high-contrast');
+                    localStorage.removeItem('highContrast');
+                    localStorage.removeItem('textSize');
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            function loadSavedSettings() {
+                if (localStorage.getItem('highContrast') === 'true') {
+                    document.body.classList.add('high-contrast');
+                }
+                
+                const savedTextSize = localStorage.getItem('textSize');
+                if (savedTextSize) {
+                    textSize = parseInt(savedTextSize);
+                    document.documentElement.style.fontSize = textSize + '%';
+                }
+            }
+            
+            window.addEventListener('load', loadSavedSettings);
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    
+    <!-- تحسين محركات البحث SEO -->
+    <meta name="description" content="دليل شامل للعناية بالكلاب في Loving Homes - نصائح الخبراء للتغذية، التمرين، النظافة، الرعاية البيطرية، العناية بالفراء والصحة النفسية للكلاب في هونغ كونغ.">
+    <meta name="keywords" content="عناية بالكلاب, رعاية كلاب, صحة الكلاب, تنظيف كلاب, تغذية كلاب, تدريب كلاب, Loving Homes, هونغ كونغ">
+    <meta name="author" content="Loving Homes Dog Hotel">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#8B5A2B">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="دليل العناية بالكلاب - Loving Homes هونغ كونغ">
+    <meta property="og:description" content="كل ما تحتاج معرفته لرعاية كلبك بشكل صحيح: نصائح التغذية، التمرين، النظافة، والرعاية البيطرية">
+    <meta property="og:image" content="images/logo.png">
+    <meta property="og:url" content="https://www.lovinghomes.hk/care">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="دليل العناية بالكلاب">
+    <meta name="twitter:description" content="نصائح الخبراء لرعاية كلبك">
+    <meta name="twitter:image" content="images/logo.png">
+    
+    <title>دليل العناية بالكلاب - Loving Homes Dog Hotel | نصائح وإرشادات احترافية</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* تنسيقات خاصة بصفحة العناية */
+        .care-section {
+            padding: 3rem 5%;
+        }
+        
+        .care-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .care-card {
+            background: #FFFFFF;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(74, 74, 74, 0.1);
+            border: 1px solid #E0E0E0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            will-change: transform;
+        }
+        
+        .care-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(139, 90, 43, 0.15);
+        }
+        
+        .care-card-image {
+            height: 200px;
+            background-color: #F5F5F5;
+            background-size: cover;
+            background-position: center;
+            border-bottom: 3px solid #C19A6B;
+            transition: transform 0.5s ease;
+            aspect-ratio: 16/9;
+        }
+        
+        .care-card:hover .care-card-image {
+            transform: scale(1.05);
+        }
+        
+        .care-card-content {
+            padding: 1.5rem;
+            flex-grow: 1;
+        }
+        
+        .care-card h3 {
+            color: #8B5A2B;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+        
+        .care-card p {
+            color: #4A4A4A;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        
+        .care-tips-section {
+            background-color: #F5F5F5;
+            padding: 3rem 5%;
+        }
+        
+        .tip-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            align-items: flex-start;
+            background: #FFFFFF;
+            padding: 1rem;
+            border-radius: 8px;
+            border-right: 4px solid #8B5A2B;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .tip-icon {
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+            -webkit-border-radius: 50%;
+            -moz-border-radius: 50%;
+        }
+        
+        .seasonal-tips {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .season-card {
+            background: #FFFFFF;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border: 1px solid #E0E0E0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+        
+        .season-card:hover {
+            border-color: #8B5A2B;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(139, 90, 43, 0.1);
+        }
+        
+        .season-card h3 {
+            color: #8B5A2B;
+            margin-bottom: 1rem;
+        }
+        
+        .checklist {
+            list-style: none;
+            text-align: right;
+        }
+        
+        .checklist li {
+            margin-bottom: 0.8rem;
+            color: #4A4A4A;
+        }
+        
+        .daily-checklist {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(74, 74, 74, 0.1);
+            border: 1px solid #E0E0E0;
+        }
+        
+        .emergency-contact {
+            background: #F5F5F5;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            border-right: 4px solid #8B5A2B;
+            transition: all 0.3s ease;
+        }
+        
+        .emergency-contact:hover {
+            background: #FFFFFF;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(139, 90, 43, 0.1);
+        }
+        
+        .emergency-contact h3 {
+            color: #8B5A2B;
+            margin-bottom: 1rem;
+        }
+        
+        .emergency-number {
+            font-size: 1.5rem;
+            color: #4A4A4A;
+            font-weight: bold;
+            margin: 0.5rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        
+        .section-title h2 {
+            color: #8B5A2B;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(to right, #8B5A2B, #C19A6B);
+            -webkit-transform: translateX(50%);
+            -moz-transform: translateX(50%);
+        }
+        
+        .intro-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #4A4A4A;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .emergency-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .care-section {
+                padding: 2rem 3%;
+            }
+            
+            .care-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            
+            .care-card-image {
+                height: 180px;
+            }
+            
+            .care-card-content {
+                padding: 1.2rem;
+            }
+            
+            .tip-item {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            
+            .seasonal-tips {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            
+            .daily-checklist {
+                padding: 1.5rem;
+            }
+            
+            .emergency-contact {
+                padding: 1.5rem;
+            }
+            
+            .emergency-number {
+                font-size: 1.2rem;
+            }
+            
+            .section-title::after {
+                width: 60px;
+            }
+            
+            .intro-text {
+                font-size: 1rem;
+            }
+            
+            .emergency-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .care-card h3 {
+                font-size: 1.2rem;
+            }
+            
+            .season-card {
+                padding: 1rem;
+            }
+            
+            .emergency-number {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.webp" alt="شعار Loving Homes Dog Hotel" loading="eager" width="50" height="50" decoding="async">
+            <span>Loving Homes Dog Hotel</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="adopt.html">تبني كلاب</a></li>
+            <li><a href="available-dogs.html">الكلاب المتاحة</a></li>
+            <li><a href="care.html" class="active">العناية بالكلاب</a></li>
+            <li><a href="nutrition-tips.html">نصائح التغذية</a></li>
+            <li><a href="training.html">التدريب</a></li>
+            <li><a href="services.html">الخدمات</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>دليل العناية بالكلاب من Loving Homes</h1>
+        <p>كل ما تحتاج معرفته لرعاية كلبك بشكل صحيح</p>
+    </section>
+
+    <!-- مقدمة عن العناية -->
+    <section style="padding: 3rem 5%; background-color: #FFFFFF;">
+        <div class="section-title">
+            <h2>لماذا العناية الجيدة مهمة؟</h2>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p class="intro-text">في Loving Homes، نؤمن أن العناية الجيدة بالكلب تضمن له حياة سعيدة وصحية. في هونغ كونغ، حيث المساحات محدودة، من المهم فهم احتياجات كلبك الخاصة لتوفير بيئة مناسبة له.</p>
+        </div>
+    </section>
+
+    <!-- أساسيات العناية اليومية -->
+    <section style="padding: 3rem 5%; background-color: #F5F5F5;">
+        <div class="section-title">
+            <h2>أساسيات العناية اليومية</h2>
+        </div>
+        <div class="care-grid">
+            <!-- بطاقة التغذية -->
+            <div class="care-card">
+                <div class="care-card-image" style="background-image: url('images/اطعام\ كلب.webp'); background-size: cover; background-position: center;"></div>
+                <div class="care-card-content">
+                    <h3>التغذية السليمة</h3>
+                    <p>الطعام المناسب لكلبك يعتمد على عمره، حجمه، ومستوى نشاطه. في Loving Homes نقدم استشارات تغذية مجانية.</p>
+                    <ul class="checklist">
+                        <li>قدم وجبتين يومياً للكلاب البالغة</li>
+                        <li>وفر ماء نظيفاً دائماً</li>
+                        <li>استشر أخصائي تغذية Loving Homes</li>
+                        <li>تجنب إعطاء الطعام من المائدة</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- بطاقة التمرين -->
+            <div class="care-card">
+                <div class="care-card-image" style="background-image: url('images/تمارين للكلب.webp'); background-size: cover; background-position: center;"></div>
+                <div class="care-card-content">
+                    <h3>التمرين والنشاط</h3>
+                    <p>الكلاب تحتاج نشاطاً يومياً للحفاظ على صحتها. ننظم رحلات وتمشية يومية في حدائق هونغ كونغ.</p>
+                    <ul class="checklist">
+                        <li>30-60 دقيقة مشي يومياً</li>
+                        <li>ألعاب التفاعل في حدائق الكلاب</li>
+                        <li>أنشطة جماعية مع كلاب Loving Homes</li>
+                        <li>تمارين ذهنية وألعاب ذكاء</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- بطاقة النظافة -->
+            <div class="care-card">
+                <div class="care-card-image" style="background-image: url('images/نظافة واستحمام الكلب.webp'); background-size: cover; background-position: center;"></div>
+                <div class="care-card-content">
+                    <h3>النظافة والاستحمام</h3>
+                    <p>خدمات تنظيف احترافية في فندق Loving Homes باستخدام منتجات طبيعية وآمنة.</p>
+                    <ul class="checklist">
+                        <li>استحمام مرة كل 4-6 أسابيع</li>
+                        <li>تنظيف الأسنان يومياً</li>
+                        <li>قص الأظافر شهرياً</li>
+                        <li>تنظيف الأذن أسبوعياً</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- بطاقة الرعاية البيطرية -->
+            <div class="care-card">
+                <div class="care-card-image" style="background-image: url('images/الرعاية\ البيطرية\ للكلب.webp'); background-size: cover; background-position: center;"></div>
+                <div class="care-card-content">
+                    <h3>الرعاية البيطرية</h3>
+                    <p>نتعاون مع أفضل الأطباء البيطريين في هونغ كونغ لضمان صحة كلبك.</p>
+                    <ul class="checklist">
+                        <li>فحص سنوي شامل</li>
+                        <li>تحديث التطعيمات</li>
+                        <li>الوقاية من الطفيليات</li>
+                        <li>استشارات صحية مجانية</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- بطاقة العناية بالفراء -->
+            <div class="care-card">
+                <div class="care-card-image" style="background-image: url('images/قص شعر الكلب.webp'); background-size: cover; background-position: center;"></div>
+                <div class="care-card-content">
+                    <h3>العناية بالفراء</h3>
+                    <p>خدمات تصفيف وتشذيب فراء الكلاب في صالون Loving Homes المتخصص.</p>
+                    <ul class="checklist">
+                        <li>تمشيط يومي للكلاب ذات الفراء الطويل</li>
+                        <li>استخدام منتجات طبيعية</li>
+                        <li>قص احترافي حسب السلالة</li>
+                        <li>علاجات ترطيب للفراء</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- بطاقة الصحة النفسية -->
+            <div class="care-card">
+                <div class="care-card-image" style="background-image: url('images/الصحة\ النفسية\ للكلب.webp'); background-size: cover; background-position: center;"></div>
+                <div class="care-card-content">
+                    <h3>الصحة النفسية</h3>
+                    <p>نقدم برامج ترفيهية وتحفيز ذهني للكلاب في فندق Loving Homes.</p>
+                    <ul class="checklist">
+                        <li>ألعاب تفاعلية وذكاء</li>
+                        <li>جلسات لعب جماعية</li>
+                        <li>تدريب يومي منتظم</li>
+                        <li>وقت مخصص للعب مع المشرفين</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- نصائح موسمية لهونغ كونغ -->
+    <section style="padding: 3rem 5%; background-color: #FFFFFF;">
+        <div class="section-title">
+            <h2>نصائح موسمية لهونغ كونغ من Loving Homes</h2>
+        </div>
+        <div class="seasonal-tips">
+            <div class="season-card">
+                <h3>الصيف الحار</h3>
+                <ul class="checklist" style="text-align: right;">
+                    <li>تجنب المشي في منتصف النهار</li>
+                    <li>وفر تكييفاً مناسباً</li>
+                    <li>احذر من ضربة الشمس</li>
+                    <li>رحلات مائية في Loving Homes</li>
+                </ul>
+            </div>
+            
+            <div class="season-card">
+                <h3>موسم الأمطار</h3>
+                <ul class="checklist" style="text-align: right;">
+                    <li>جفف كلبك بعد المشي</li>
+                    <li>استخدم معطف مطر</li>
+                    <li>نظف الأقدام جيداً</li>
+                    <li>أنشطة داخلية في Loving Homes</li>
+                </ul>
+            </div>
+            
+            <div class="season-card">
+                <h3>الخريف المعتدل</h3>
+                <ul class="checklist" style="text-align: right;">
+                    <li>وقت مثالي للتنزه الطويل</li>
+                    <li>رحلات إلى حدائق هونغ كونغ</li>
+                    <li>نشاطات خارجية مكثفة</li>
+                    <li>تجهيز لفصل الشتاء</li>
+                </ul>
+            </div>
+            
+            <div class="season-card">
+                <h3>الشتاء البارد</h3>
+                <ul class="checklist" style="text-align: right;">
+                    <li>وفر ملابس دافئة</li>
+                    <li>تدفئة مناسبة في الغرف</li>
+                    <li>تقليل وقت المشي في البرد</li>
+                    <li>أنشطة داخلية دافئة</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- قائمة الفحص اليومية -->
+    <section style="padding: 3rem 5%; background-color: #F5F5F5;">
+        <div class="section-title">
+            <h2>قائمة الفحص اليومية من Loving Homes</h2>
+        </div>
+        <div class="daily-checklist">
+            <ul class="checklist">
+                <li>تقديم وجبة الإفطار</li>
+                <li>نزهة صباحية (15-30 دقيقة)</li>
+                <li>تقديم وجبة العشاء</li>
+                <li>نزهة مسائية (30-45 دقيقة)</li>
+                <li>تمشيط الفراء</li>
+                <li>تفقد الأذنين والعينين</li>
+                <li>تعبئة وعاء الماء</li>
+                <li>وقت للعب والتدريب</li>
+                <li>إعطاء أي أدوية إذا لزم الأمر</li>
+            </ul>
+            
+            <div style="background-color: #8B5A2B; color: #F8F4EC; padding: 1rem; border-radius: 8px; margin-top: 1.5rem; text-align: center;">
+                <p style="font-size: 1.1rem;">نصيحة Loving Homes: حافظ على روتين ثابت يومياً - الكلاب تحب الانتظام</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- أرقام الطوارئ -->
+    <section style="padding: 3rem 5%; background-color: #FFFFFF;">
+        <div class="section-title">
+            <h2>أرقام الطوارئ البيطرية - Loving Homes</h2>
+        </div>
+        <div class="emergency-grid">
+            <div class="emergency-contact">
+                <h3>مستشفى Loving Homes البيطري</h3>
+                <div class="emergency-number">+852 2522 2222</div>
+                <p>24 ساعة - حي كولون</p>
+                <p style="color: #6B6B6B;">خدمة طوارئ على مدار الساعة</p>
+            </div>
+            <div class="emergency-contact">
+                <h3>مركز Loving Homes البيطري</h3>
+                <div class="emergency-number">+852 2891 9999</div>
+                <p>24 ساعة - جزيرة هونغ كونغ</p>
+                <p style="color: #6B6B6B;">خدمة طوارئ على مدار الساعة</p>
+            </div>
+            <div class="emergency-contact">
+                <h3>عيادة Loving Homes</h3>
+                <div class="emergency-number">+852 2668 6688</div>
+                <p>8 صباحاً - 12 ليلاً - تسوين وان</p>
+                <p style="color: #6B6B6B;">مواعيد مرنة للاستشارات</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- نصيحة إضافية -->
+    <section style="padding: 2rem 5%; text-align: center; background-color: #F5F5F5;">
+        <p style="font-size: 1.2rem; color: #4A4A4A;">للاستشارات المجانية في العناية بالكلاب: <strong style="color: #8B5A2B; font-size: 1.5rem;">+852 1234 5678</strong></p>
+    </section>
+
+    <!-- قائمة إمكانية الوصول المدمجة -->
+    <div class="accessibility-menu">
+        <button class="accessibility-toggle" id="accessibilityToggle" aria-label="قائمة إمكانية الوصول">
+            <span class="toggle-text">إمكانية الوصول</span>
+            <span class="toggle-arrow">▼</span>
+        </button>
+        
+        <div class="accessibility-options" id="accessibilityOptions">
+            <button class="accessibility-btn" id="highContrast" aria-label="تفعيل التباين العالي">
+                <span class="btn-text">تباين عالي</span>
+            </button>
+            <button class="accessibility-btn" id="increaseText" aria-label="تكبير النص">
+                <span class="btn-text">تكبير النص</span>
+            </button>
+            <button class="accessibility-btn" id="decreaseText" aria-label="تصغير النص">
+                <span class="btn-text">تصغير النص</span>
+            </button>
+            <button class="accessibility-btn" id="resetSettings" aria-label="إعادة ضبط الإعدادات">
+                <span class="btn-text">إعادة ضبط</span>
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Loving Homes Dog Hotel - جميع الحقوق محفوظة</p>
+        <p>هونغ كونغ | هاتف: +852 1234 5678 | البريد: info@lovinghomes.hk</p>
+    </footer>
+
+    <script src="main.js" defer></script>
+    <script>
+        // قائمة إمكانية الوصول
+        (function() {
+            const toggle = document.getElementById('accessibilityToggle');
+            const options = document.getElementById('accessibilityOptions');
+            const highContrastBtn = document.getElementById('highContrast');
+            const increaseTextBtn = document.getElementById('increaseText');
+            const decreaseTextBtn = document.getElementById('decreaseText');
+            const resetBtn = document.getElementById('resetSettings');
+            
+            let textSize = 100;
+            
+            if (toggle) {
+                toggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    requestAnimationFrame(() => {
+                        options.classList.toggle('show');
+                        const arrow = this.querySelector('.toggle-arrow');
+                        arrow.innerHTML = options.classList.contains('show') ? '▲' : '▼';
+                    });
+                });
+            }
+            
+            document.addEventListener('click', function(event) {
+                if (options && options.classList.contains('show')) {
+                    if (!options.contains(event.target) && !toggle.contains(event.target)) {
+                        options.classList.remove('show');
+                        const arrow = toggle.querySelector('.toggle-arrow');
+                        arrow.innerHTML = '▼';
+                    }
+                }
+            });
+            
+            if (highContrastBtn) {
+                highContrastBtn.addEventListener('click', function() {
+                    document.body.classList.toggle('high-contrast');
+                    localStorage.setItem('highContrast', document.body.classList.contains('high-contrast'));
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (increaseTextBtn) {
+                increaseTextBtn.addEventListener('click', function() {
+                    if (textSize < 150) {
+                        textSize += 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (decreaseTextBtn) {
+                decreaseTextBtn.addEventListener('click', function() {
+                    if (textSize > 70) {
+                        textSize -= 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (resetBtn) {
+                resetBtn.addEventListener('click', function() {
+                    textSize = 100;
+                    document.documentElement.style.fontSize = '';
+                    document.body.classList.remove('high-contrast');
+                    localStorage.removeItem('highContrast');
+                    localStorage.removeItem('textSize');
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            function loadSavedSettings() {
+                if (localStorage.getItem('highContrast') === 'true') {
+                    document.body.classList.add('high-contrast');
+                }
+                
+                const savedTextSize = localStorage.getItem('textSize');
+                if (savedTextSize) {
+                    textSize = parseInt(savedTextSize);
+                    document.documentElement.style.fontSize = textSize + '%';
+                }
+            }
+            
+            window.addEventListener('load', loadSavedSettings);
+        })();
+    </script>
+</body>
+</html>

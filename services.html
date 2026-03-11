@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    
+    <!-- تحسين محركات البحث SEO -->
+    <meta name="description" content="خدمات Loving Homes Dog Hotel في هونغ كونغ - إقامة فندقية فاخرة، رعاية نهارية، تدريب احترافي، تنظيف واستحمام، تمشية كلاب، واستشارات بيطرية.">
+    <meta name="keywords" content="فندق كلاب هونغ كونغ, رعاية كلاب, تدريب كلاب, تنظيف كلاب, تمشية كلاب, استشارات بيطرية, Loving Homes">
+    <meta name="author" content="Loving Homes Dog Hotel">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#8B5A2B">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="خدمات Loving Homes - فندق ورعاية الكلاب في هونغ كونغ">
+    <meta property="og:description" content="مجموعة متكاملة من الخدمات الفندقية والرعاية لكلبك - إقامة، تدريب، تنظيف، تمشية، واستشارات">
+    <meta property="og:image" content="images/logo.png">
+    <meta property="og:url" content="https://www.lovinghomes.hk/services">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="خدمات Loving Homes">
+    <meta name="twitter:description" content="كل ما يحتاجه كلبك في مكان واحد">
+    <meta name="twitter:image" content="images/logo.png">
+    
+    <title>الخدمات - Loving Homes Dog Hotel | فندق ورعاية الكلاب في هونغ كونغ</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* تنسيقات خاصة بصفحة الخدمات */
+        .services-section {
+            padding: 3rem 5%;
+        }
+        
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .service-card {
+            background: #FFFFFF;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(74, 74, 74, 0.1);
+            border: 1px solid #E0E0E0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            will-change: transform;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(139, 90, 43, 0.15);
+        }
+        
+        .service-header {
+            background: linear-gradient(135deg, #8B5A2B, #C19A6B);
+            padding: 1.5rem;
+            text-align: center;
+            position: relative;
+            min-height: 100px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .service-header h3 {
+            color: #F8F4EC;
+            margin: 0;
+            font-size: 1.3rem;
+        }
+        
+        .service-content {
+            padding: 1.5rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .service-description {
+            color: #4A4A4A;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+        
+        .price-tag {
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            display: inline-block;
+            font-weight: bold;
+            margin: 0.5rem 0 1rem;
+            font-size: 1rem;
+            align-self: flex-start;
+            -webkit-border-radius: 25px;
+            -moz-border-radius: 25px;
+        }
+        
+        .service-features {
+            list-style: none;
+            margin: 1rem 0;
+            flex-grow: 1;
+        }
+        
+        .service-features li {
+            margin-bottom: 0.7rem;
+            color: #4A4A4A;
+            font-size: 0.95rem;
+        }
+        
+        .btn-service {
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            border: none;
+            padding: 0.8rem;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin-top: auto;
+            font-size: 1rem;
+        }
+        
+        .btn-service:hover {
+            background-color: #C19A6B;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(139, 90, 43, 0.3);
+        }
+        
+        .packages-section {
+            padding: 3rem 5%;
+            background-color: #F5F5F5;
+        }
+        
+        .packages-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+        
+        .package-card {
+            flex: 1;
+            min-width: 280px;
+            max-width: 350px;
+            background-color: #FFFFFF;
+            padding: 2rem 2rem 1.5rem 2rem;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #E0E0E0;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(74, 74, 74, 0.1);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            will-change: transform;
+        }
+        
+        .package-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(139, 90, 43, 0.15);
+        }
+        
+        .package-card.popular {
+            border: 2px solid #8B5A2B;
+            background-color: #F8F4EC;
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(139, 90, 43, 0.2);
+            z-index: 2;
+        }
+        
+        .package-card.custom {
+            border: 2px dashed #C19A6B;
+            background-color: #F8F4EC;
+        }
+        
+        .popular-badge {
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            white-space: nowrap;
+            z-index: 3;
+            -webkit-border-radius: 20px;
+            -moz-border-radius: 20px;
+        }
+        
+        .custom-badge {
+            background-color: #C19A6B;
+            color: #4A4A4A;
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            white-space: nowrap;
+            z-index: 3;
+            -webkit-border-radius: 20px;
+            -moz-border-radius: 20px;
+        }
+        
+        .package-card h3 {
+            color: #8B5A2B;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            margin-top: 0.5rem;
+        }
+        
+        .package-price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #4A4A4A;
+            margin-bottom: 1rem;
+            min-height: 70px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .package-price span {
+            font-size: 1rem;
+            color: #6B6B6B;
+            display: block;
+            margin-top: 0.3rem;
+        }
+        
+        .custom-note {
+            background-color: #F5F5F5;
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 0.5rem 0 1rem 0;
+            font-size: 0.9rem;
+            color: #4A4A4A;
+            border-right: 3px solid #8B5A2B;
+            text-align: right;
+        }
+        
+        .package-features {
+            list-style: none;
+            margin: 0 0 1.5rem 0;
+            padding: 0;
+            flex-grow: 1;
+            text-align: right;
+            min-height: 200px;
+        }
+        
+        .package-features li {
+            margin-bottom: 0.8rem;
+            color: #4A4A4A;
+            font-size: 0.95rem;
+            padding-right: 0.5rem;
+            border-bottom: 1px dotted #E0E0E0;
+            padding-bottom: 0.5rem;
+        }
+        
+        .package-features li:last-child {
+            border-bottom: none;
+        }
+        
+        .custom-message {
+            color: #4A4A4A;
+            font-size: 0.9rem;
+            margin: 0.5rem 0 1.5rem 0;
+            text-align: right;
+            border-top: 1px dashed #C19A6B;
+            padding-top: 1rem;
+            min-height: 70px;
+        }
+        
+        .btn-package {
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            border: none;
+            padding: 0.8rem;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin-top: auto;
+            font-size: 1rem;
+            position: relative;
+            bottom: 0;
+        }
+        
+        .btn-package:hover {
+            background-color: #C19A6B;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(139, 90, 43, 0.3);
+        }
+        
+        /* توحيد ارتفاعات العناصر داخل البطاقات */
+        .package-card .package-features {
+            min-height: 220px;
+        }
+        
+        .package-card.custom .package-features {
+            min-height: 140px;
+        }
+        
+        .package-card .custom-message {
+            min-height: 80px;
+        }
+        
+        .testimonials-section {
+            padding: 3rem 5%;
+            background-color: #FFFFFF;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .testimonial-card {
+            background-color: #F5F5F5;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-right: 4px solid #8B5A2B;
+            transition: transform 0.3s ease;
+            will-change: transform;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 15px rgba(139, 90, 43, 0.1);
+        }
+        
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .testimonial-name h4 {
+            color: #8B5A2B;
+            margin: 0;
+        }
+        
+        .testimonial-text {
+            color: #4A4A4A;
+            line-height: 1.6;
+            margin: 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        
+        .section-title h2 {
+            color: #8B5A2B;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(to right, #8B5A2B, #C19A6B);
+            -webkit-transform: translateX(50%);
+            -moz-transform: translateX(50%);
+        }
+        
+        .contact-cta {
+            padding: 2rem 5%;
+            text-align: center;
+            background-color: #F5F5F5;
+        }
+        
+        .contact-cta p {
+            font-size: 1.2rem;
+            color: #4A4A4A;
+        }
+        
+        .contact-cta strong {
+            color: #8B5A2B;
+            font-size: 1.5rem;
+        }
+        
+        .note-box {
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            padding: 1rem;
+            border-radius: 5px;
+            text-align: center;
+            margin: 2rem 0;
+        }
+        
+        @media (max-width: 768px) {
+            .service-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            
+            .packages-grid {
+                gap: 1.5rem;
+            }
+            
+            .package-card.popular {
+                transform: scale(1);
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-title::after {
+                width: 60px;
+            }
+            
+            .contact-cta p {
+                font-size: 1rem;
+            }
+            
+            .contact-cta strong {
+                font-size: 1.2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .service-card .service-header h3 {
+                font-size: 1.2rem;
+            }
+            
+            .package-card h3 {
+                font-size: 1.3rem;
+            }
+            
+            .package-price {
+                font-size: 1.5rem;
+                min-height: 60px;
+            }
+            
+            .testimonial-card {
+                padding: 1rem;
+            }
+        }
+        
+        @media (min-width: 1400px) {
+            .service-grid {
+                grid-template-columns: repeat(3, 1fr);
+                max-width: 1400px;
+                margin: 2rem auto;
+            }
+            
+            .packages-grid {
+                max-width: 1400px;
+                margin: 2rem auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.webp" alt="شعار Loving Homes Dog Hotel" loading="eager" width="50" height="50" decoding="async">
+            <span>Loving Homes Dog Hotel</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="adopt.html">تبني كلاب</a></li>
+            <li><a href="available-dogs.html">الكلاب المتاحة</a></li>
+            <li><a href="care.html">العناية بالكلاب</a></li>
+            <li><a href="nutrition-tips.html">نصائح التغذية</a></li>
+            <li><a href="training.html">التدريب</a></li>
+            <li><a href="services.html" class="active">الخدمات</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>خدمات Loving Homes</h1>
+        <p>نقدم مجموعة متكاملة من الخدمات الفندقية والرعاية لكلبك في هونغ كونغ</p>
+    </section>
+
+    <!-- الخدمات الرئيسية -->
+    <section class="services-section">
+        <div class="section-title">
+            <h2>خدماتنا المميزة</h2>
+        </div>
+        <div class="service-grid">
+            
+            <!-- خدمة 1: إقامة فندقية -->
+            <div class="service-card">
+                <div class="service-header">
+                    <h3>إقامة فندقية</h3>
+                </div>
+                <div class="service-content">
+                    <p class="service-description">غرف فاخرة ومكيفة مع رعاية على مدار الساعة في فندق Loving Homes</p>
+                    <div class="price-tag">350 HKD / ليلة</div>
+                    <ul class="service-features">
+                        <li>غرف فردية مكيفة</li>
+                        <li>3 وجبات يومياً</li>
+                        <li>تمشية صباحية ومسائية</li>
+                        <li>تقارير يومية بالصور</li>
+                    </ul>
+                    <button class="btn-service" onclick="alert('تم إرسال طلب حجز الإقامة الفندقية')">احجز الآن</button>
+                </div>
+            </div>
+            
+            <!-- خدمة 2: رعاية نهارية -->
+            <div class="service-card">
+                <div class="service-header">
+                    <h3>رعاية نهارية</h3>
+                </div>
+                <div class="service-content">
+                    <p class="service-description">رعاية كلبك أثناء انشغالك في العمل في بيئة آمنة وممتعة</p>
+                    <div class="price-tag">200 HKD / يوم</div>
+                    <ul class="service-features">
+                        <li>استلام وتوصيل مجاني</li>
+                        <li>وجبة غداء متكاملة</li>
+                        <li>أنشطة وتمرين</li>
+                        <li>مراقبة بالفيديو</li>
+                    </ul>
+                    <button class="btn-service" onclick="alert('تم إرسال طلب حجز الرعاية النهارية')">احجز الآن</button>
+                </div>
+            </div>
+            
+            <!-- خدمة 3: تدريب احترافي -->
+            <div class="service-card">
+                <div class="service-header">
+                    <h3>تدريب احترافي</h3>
+                </div>
+                <div class="service-content">
+                    <p class="service-description">جلسات تدريب فردية مع مدربين معتمدين من Loving Homes</p>
+                    <div class="price-tag">300 HKD / جلسة</div>
+                    <ul class="service-features">
+                        <li>تدريب الطاعة الأساسية</li>
+                        <li>تصحيح السلوك</li>
+                        <li>تدريب متقدم</li>
+                        <li>تقرير تقدم أسبوعي</li>
+                    </ul>
+                    <button class="btn-service" onclick="alert('تم إرسال طلب حجز جلسة تدريب')">احجز الآن</button>
+                </div>
+            </div>
+            
+            <!-- خدمة 4: تنظيف واستحمام -->
+            <div class="service-card">
+                <div class="service-header">
+                    <h3>تنظيف واستحمام</h3>
+                </div>
+                <div class="service-content">
+                    <p class="service-description">خدمات تنظيف احترافية باستخدام منتجات طبيعية وآمنة</p>
+                    <div class="price-tag">250 HKD</div>
+                    <ul class="service-features">
+                        <li>استحمام بشامبو طبيعي</li>
+                        <li>قص وتشذيب الفراء</li>
+                        <li>تنظيف الأذن والأسنان</li>
+                        <li>قص الأظافر</li>
+                    </ul>
+                    <button class="btn-service" onclick="alert('تم إرسال طلب حجز خدمة التنظيف')">احجز الآن</button>
+                </div>
+            </div>
+            
+            <!-- خدمة 5: تمشية الكلاب -->
+            <div class="service-card">
+                <div class="service-header">
+                    <h3>تمشية الكلاب</h3>
+                </div>
+                <div class="service-content">
+                    <p class="service-description">خدمة تمشية يومية في حدائق هونغ كونغ مع مشرفين محترفين</p>
+                    <div class="price-tag">120 HKD / ساعة</div>
+                    <ul class="service-features">
+                        <li>مشرفين محترفين</li>
+                        <li>تمشية فردية أو جماعية</li>
+                        <li>تغطية تأمينية</li>
+                        <li>تحديثات مباشرة</li>
+                    </ul>
+                    <button class="btn-service" onclick="alert('تم إرسال طلب حجز خدمة التمشية')">احجز الآن</button>
+                </div>
+            </div>
+            
+            <!-- خدمة 6: استشارات بيطرية -->
+            <div class="service-card">
+                <div class="service-header">
+                    <h3>استشارات بيطرية</h3>
+                </div>
+                <div class="service-content">
+                    <p class="service-description">استشارات مع أطباء بيطريين متخصصين في عيادات Loving Homes</p>
+                    <div class="price-tag">180 HKD / استشارة</div>
+                    <ul class="service-features">
+                        <li>فحص عام</li>
+                        <li>استشارات تغذية</li>
+                        <li>تطعيمات</li>
+                        <li>متابعة صحية</li>
+                    </ul>
+                    <button class="btn-service" onclick="alert('تم إرسال طلب حجز استشارة بيطرية')">احجز الآن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- باقات رعاية الكلاب -->
+    <section class="packages-section">
+        <div class="section-title">
+            <h2>باقات رعاية الكلاب</h2>
+        </div>
+        <div class="packages-grid">
+            <!-- الباقة المميزة -->
+            <div class="package-card popular">
+                <span class="popular-badge">الأكثر طلباً</span>
+                <h3>الباقة المميزة</h3>
+                <div class="package-price">
+                    مخصص
+                    <span>اتصل بنا للاستفسار</span>
+                </div>
+                <ul class="package-features">
+                    <li>المشي أربع مرات / أربعة أنشطة يومياً</li>
+                    <li>مساحة عشب خاصة</li>
+                    <li>تحديثات / صور يومية</li>
+                    <li>مكافآت حسب الاتفاق</li>
+                </ul>
+                <button class="btn-package" onclick="window.location.href='contact.html'">استفسر عن الباقة</button>
+            </div>
+            
+            <!-- الباقة الكلاسيكية -->
+            <div class="package-card">
+                <h3>الباقة الكلاسيكية</h3>
+                <div class="package-price">
+                    مخصص
+                    <span>اتصل بنا للاستفسار</span>
+                </div>
+                <ul class="package-features">
+                    <li>المشي ثلاث مرات / ثلاثة أنشطة يومياً</li>
+                    <li>حظيرة لعب داخلية</li>
+                    <li>منطقة للاسترخاء</li>
+                    <li>جلسة حلاقة وتنظيف</li>
+                </ul>
+                <button class="btn-package" onclick="window.location.href='contact.html'">استفسر عن الباقة</button>
+            </div>
+            
+            <!-- باقة اليوم -->
+            <div class="package-card">
+                <h3>باقة اليوم</h3>
+                <div class="package-price">
+                    مخصص
+                    <span>اتصل بنا للاستفسار</span>
+                </div>
+                <ul class="package-features">
+                    <li>المشي مرتين يومياً</li>
+                    <li>منطقة لعب خارجية</li>
+                    <li>مسار الرشاقة</li>
+                    <li>حفر حفرة في الرمل</li>
+                </ul>
+                <button class="btn-package" onclick="window.location.href='contact.html'">استفسر عن الباقة</button>
+            </div>
+
+            <!-- الباقة المخصصة -->
+            <div class="package-card custom">
+                <span class="custom-badge">حسب الطلب</span>
+                <h3>حزم مخصصة</h3>
+                <div class="package-price">
+                    مخصص
+                    <span>اتصل بنا</span>
+                </div>
+                <div class="custom-note">
+                    <p style="margin: 0; font-weight: bold;">للإقامات الطويلة أو الكلاب ذات المتطلبات الإضافية</p>
+                </div>
+                <ul class="package-features">
+                    <li>إقامة مخصصة حسب احتياجات كلبك</li>
+                    <li>برامج رعاية فردية</li>
+                    <li>نظام غذائي خاص</li>
+                </ul>
+                <div class="custom-message">
+                    <strong>ملاحظة:</strong> تتوفر حزم مخصصة للإقامات الطويلة أو للكلاب ذات المتطلبات الإضافية. يجب على العملاء الاتصال بالشركة لترتيب أي حزم مخصصة.
+                </div>
+                <button class="btn-package" onclick="window.location.href='contact.html'">اتصل بنا للاستفسار</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- شهادات العملاء -->
+    <section class="testimonials-section">
+        <div class="section-title">
+            <h2>ماذا يقول عملاؤنا</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-name">
+                        <h4>أحمد</h4>
+                    </div>
+                </div>
+                <p class="testimonial-text">"خدمة رائعة وفريق محترف. كلبي لولو استمتعت بإقامتها في فندق Loving Homes."</p>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-name">
+                        <h4>سارة</h4>
+                    </div>
+                </div>
+                <p class="testimonial-text">"جلسات التدريب غيرت سلوك كلبي تماماً. أصبح أكثر هدوءاً ويطيع الأوامر. شكراً لفريق Loving Homes."</p>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-name">
+                        <h4>مايكل</h4>
+                    </div>
+                </div>
+                <p class="testimonial-text">"خدمة الرعاية المؤقتة ممتازة. سافرت لمدة أسبوع وكلبي كان في أيدٍ أمينة. سأستخدمها مرة أخرى."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- دعوة للتواصل -->
+    <div class="contact-cta">
+        <p>للاستفسار عن الخدمات أو حجز موعد: <strong>+852 1234 5678</strong></p>
+        <p style="font-size: 1rem; margin-top: 0.5rem;">أو تواصل معنا عبر البريد: <strong>info@lovinghomes.hk</strong></p>
+        <p style="font-size: 0.9rem; margin-top: 0.5rem; color: #8B5A2B;">للحزم المخصصة، يرجى الاتصال بنا مباشرة</p>
+    </div>
+
+    <!-- قائمة إمكانية الوصول المدمجة -->
+    <div class="accessibility-menu">
+        <button class="accessibility-toggle" id="accessibilityToggle" aria-label="قائمة إمكانية الوصول">
+            <span class="toggle-text">إمكانية الوصول</span>
+            <span class="toggle-arrow">▼</span>
+        </button>
+        
+        <div class="accessibility-options" id="accessibilityOptions">
+            <button class="accessibility-btn" id="highContrast" aria-label="تفعيل التباين العالي">
+                <span class="btn-text">تباين عالي</span>
+            </button>
+            <button class="accessibility-btn" id="increaseText" aria-label="تكبير النص">
+                <span class="btn-text">تكبير النص</span>
+            </button>
+            <button class="accessibility-btn" id="decreaseText" aria-label="تصغير النص">
+                <span class="btn-text">تصغير النص</span>
+            </button>
+            <button class="accessibility-btn" id="resetSettings" aria-label="إعادة ضبط الإعدادات">
+                <span class="btn-text">إعادة ضبط</span>
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Loving Homes Dog Hotel - جميع الحقوق محفوظة</p>
+        <p>هونغ كونغ | هاتف: +852 1234 5678 | البريد: info@lovinghomes.hk</p>
+    </footer>
+    
+    <script src="main.js" defer></script>
+    <script>
+        // قائمة إمكانية الوصول (نفس الكود الموجود في باقي الصفحات)
+        (function() {
+            const toggle = document.getElementById('accessibilityToggle');
+            const options = document.getElementById('accessibilityOptions');
+            const highContrastBtn = document.getElementById('highContrast');
+            const increaseTextBtn = document.getElementById('increaseText');
+            const decreaseTextBtn = document.getElementById('decreaseText');
+            const resetBtn = document.getElementById('resetSettings');
+            
+            let textSize = 100;
+            
+            if (toggle) {
+                toggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    requestAnimationFrame(() => {
+                        options.classList.toggle('show');
+                        const arrow = this.querySelector('.toggle-arrow');
+                        arrow.innerHTML = options.classList.contains('show') ? '▲' : '▼';
+                    });
+                });
+            }
+            
+            document.addEventListener('click', function(event) {
+                if (options && options.classList.contains('show')) {
+                    if (!options.contains(event.target) && !toggle.contains(event.target)) {
+                        options.classList.remove('show');
+                        const arrow = toggle.querySelector('.toggle-arrow');
+                        arrow.innerHTML = '▼';
+                    }
+                }
+            });
+            
+            if (highContrastBtn) {
+                highContrastBtn.addEventListener('click', function() {
+                    document.body.classList.toggle('high-contrast');
+                    localStorage.setItem('highContrast', document.body.classList.contains('high-contrast'));
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (increaseTextBtn) {
+                increaseTextBtn.addEventListener('click', function() {
+                    if (textSize < 150) {
+                        textSize += 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (decreaseTextBtn) {
+                decreaseTextBtn.addEventListener('click', function() {
+                    if (textSize > 70) {
+                        textSize -= 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (resetBtn) {
+                resetBtn.addEventListener('click', function() {
+                    textSize = 100;
+                    document.documentElement.style.fontSize = '';
+                    document.body.classList.remove('high-contrast');
+                    localStorage.removeItem('highContrast');
+                    localStorage.removeItem('textSize');
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            function loadSavedSettings() {
+                if (localStorage.getItem('highContrast') === 'true') {
+                    document.body.classList.add('high-contrast');
+                }
+                
+                const savedTextSize = localStorage.getItem('textSize');
+                if (savedTextSize) {
+                    textSize = parseInt(savedTextSize);
+                    document.documentElement.style.fontSize = textSize + '%';
+                }
+            }
+            
+            window.addEventListener('load', loadSavedSettings);
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    
+    <!-- تحسين محركات البحث SEO -->
+    <meta name="description" content="تبني كلاب في Loving Homes - أفضل مكان لتبني الكلاب في هونغ كونغ. نوفر كلاب صحية ومطعمة مع دعم ما بعد التبني.">
+    <meta name="keywords" content="تبني كلاب, هونغ كونغ, كلاب للتبني, Loving Homes, تبني كلاب هونغ كونغ, فندق كلاب, رعاية كلاب">
+    <meta name="author" content="Loving Homes Dog Hotel">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#8B5A2B">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="تبني كلاب في Loving Homes - هونغ كونغ">
+    <meta property="og:description" content="اختر كلباً لتبنيه من Loving Homes. كلاب صحية ومطعمة في انتظار منزل محب.">
+    <meta property="og:image" content="images/logo.png">
+    <meta property="og:url" content="https://www.lovinghomes.hk/adopt">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="تبني كلاب في Loving Homes">
+    <meta name="twitter:description" content="اختر كلباً لتبنيه اليوم">
+    <meta name="twitter:image" content="images/logo.png">
+    
+    <title>تبني كلاب - Loving Homes Dog Hotel | أفضل مكان لتبني الكلاب في هونغ كونغ</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* تنسيقات إضافية خاصة بصفحة التبني */
+        .adoption-process {
+            background-color: #F5F5F5;
+            padding: 2.5rem;
+            border-radius: 10px;
+            margin: 2rem 5%;
+            border: 1px solid #E0E0E0;
+            box-shadow: 0 2px 8px rgba(74, 74, 74, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .process-steps {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .step {
+            text-align: center;
+            flex: 1;
+            min-width: 200px;
+            padding: 1rem;
+            background: #FFFFFF;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid #E0E0E0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            will-change: transform;
+        }
+        
+        .step:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(139, 90, 43, 0.15);
+            border-color: #C19A6B;
+        }
+        
+        .step-number {
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 1.5rem;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(139, 90, 43, 0.3);
+            -webkit-border-radius: 50%;
+            -moz-border-radius: 50%;
+        }
+        
+        .step h3 {
+            color: #8B5A2B;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+        
+        .step p {
+            color: #4A4A4A;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        
+        .section-title {
+            text-align: center;
+            color: #8B5A2B;
+            margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(to right, #8B5A2B, #C19A6B);
+            -webkit-transform: translateX(50%);
+            -moz-transform: translateX(50%);
+        }
+        
+        .btn-adopt {
+            background-color: #8B5A2B !important;
+            color: #F8F4EC !important;
+            transition: all 0.3s ease !important;
+            cursor: pointer;
+            border: none;
+        }
+        
+        .btn-adopt:hover {
+            background-color: #C19A6B !important;
+            transform: translateY(-3px);
+            box-shadow: 0 4px 10px rgba(139, 90, 43, 0.3) !important;
+        }
+        
+        .btn-view-all {
+            background-color: #8B5A2B !important;
+            color: #F8F4EC !important;
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            -webkit-border-radius: 5px;
+            -moz-border-radius: 5px;
+        }
+        
+        .btn-view-all:hover {
+            background-color: #C19A6B !important;
+            transform: translateY(-3px);
+        }
+        
+        .benefits-section {
+            background-color: #F5F5F5;
+            padding: 3rem 5%;
+            margin: 2rem 0;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .benefit-card {
+            background: #FFFFFF;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #E0E0E0;
+            transition: all 0.3s ease;
+            will-change: transform, border-color;
+        }
+        
+        .benefit-card:hover {
+            border-color: #8B5A2B;
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(139, 90, 43, 0.1);
+        }
+        
+        .benefit-card h3 {
+            color: #8B5A2B;
+            margin-bottom: 0.5rem;
+        }
+        
+        .benefit-card p {
+            color: #4A4A4A;
+        }
+        
+        .faq-item {
+            background: #FFFFFF;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            border-right: 4px solid #8B5A2B;
+            transition: all 0.3s ease;
+        }
+        
+        .faq-item:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 15px rgba(139, 90, 43, 0.1);
+        }
+        
+        @media (max-width: 768px) {
+            .adoption-process {
+                padding: 1.5rem;
+                margin: 1rem 3%;
+            }
+            
+            .process-steps {
+                gap: 1rem;
+            }
+            
+            .step {
+                min-width: 150px;
+                padding: 0.8rem;
+            }
+            
+            .step-number {
+                width: 50px;
+                height: 50px;
+                font-size: 1.2rem;
+            }
+            
+            .benefits-section {
+                padding: 2rem 3%;
+            }
+            
+            .benefits-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            
+            .section-title::after {
+                width: 60px;
+            }
+            
+            .faq-item {
+                padding: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .step {
+                min-width: 130px;
+            }
+            
+            .step-number {
+                width: 45px;
+                height: 45px;
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- شريط التنقل المحسن -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.webp" alt="شعار Loving Homes Dog Hotel" loading="eager" width="50" height="50" decoding="async">
+            <span>Loving Homes Dog Hotel</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="adopt.html" class="active">تبني كلاب</a></li>
+            <li><a href="available-dogs.html">الكلاب المتاحة</a></li>
+            <li><a href="care.html">العناية بالكلاب</a></li>
+            <li><a href="nutrition-tips.html">نصائح التغذية</a></li>
+            <li><a href="training.html">التدريب</a></li>
+            <li><a href="services.html">الخدمات</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </nav>
+
+    <!-- عنوان الصفحة -->
+    <section class="hero">
+        <h1>تبني كلاب في Loving Homes</h1>
+        <p>تعرف على عملية التبني وابحث عن صديقك الجديد في هونغ كونغ</p>
+    </section>
+
+    <!-- شرح عملية التبني -->
+    <section class="adoption-process">
+        <h2 class="section-title">كيف تتبنى كلباً من Loving Homes؟</h2>
+        <div class="process-steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>اختر كلبك</h3>
+                <p>تصفح الكلاب المتاحة في Loving Homes واختر الكلب الذي يناسب عائلتك</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>تواصل معنا</h3>
+                <p>املأ نموذج الاتصال أو اتصل بفريق Loving Homes لتحديد موعد للزيارة</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>قم بزيارة الكلب</h3>
+                <p>تعرف على الكلب شخصياً في فندق Loving Homes وتأكد من التوافق</p>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>استكمل الإجراءات</h3>
+                <p>وقع اتفاقية التبني مع Loving Homes واستلم كلبك الجديد</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- فوائد التبني من Loving Homes -->
+    <section class="benefits-section">
+        <h2 class="section-title">لماذا تتبنى من Loving Homes؟</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <h3>فحص بيطري كامل</h3>
+                <p>جميع الكلاب تخضع لفحص طبي شامل وتطعيمات قبل التبني</p>
+            </div>
+            <div class="benefit-card">
+                <h3>تطعيمات مجانية</h3>
+                <p>أول سنة من التطعيمات مجاناً في عيادات Loving Homes</p>
+            </div>
+            <div class="benefit-card">
+                <h3>دعم ما بعد التبني</h3>
+                <p>استشارات مجانية لمدة 6 أشهر بعد التبني</p>
+            </div>
+            <div class="benefit-card">
+                <h3>حقيبة ترحيب</h3>
+                <p>هدية من Loving Homes تشمل طعام وألعاب ومستلزمات</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- عرض الكلاب المتاحة -->
+    <section style="padding: 2rem 5%;">
+        <h2 class="section-title">كلاب متاحة للتبني الآن</h2>
+        <div class="dog-cards">
+            <!-- كلب 1 - مع تحسينات الصور -->
+            <div class="dog-card">
+                <img src="images/مكس للتبني.webp" 
+                     alt="لولو - كلبة مكس للتبني في هونغ كونغ" 
+                     loading="lazy" 
+                     width="300" 
+                     height="250"
+                     decoding="async">
+                <div class="dog-card-content">
+                    <h3>لولو</h3>
+                    <p><strong>النوع:</strong> أنثى - سنتان - مكس</p>
+                    <p><strong>الشخصية:</strong> لطيفة ومرحة، تحب الأطفال</p>
+                    <p><strong>متواجدة في:</strong> فرع كولون</p>
+                    <a href="contact.html" class="btn btn-adopt" style="width: 100%; text-align: center; margin-top: 1rem;">استفسر عن لولو</a>
+                </div>
+            </div>
+            
+            <!-- كلب 2 -->
+            <div class="dog-card">
+                <img src="images/جولدن ريتريفر للتبني.webp" 
+                     alt="ماكس - جولدن ريتريفر للتبني في هونغ كونغ" 
+                     loading="lazy" 
+                     width="300" 
+                     height="250"
+                     decoding="async">
+                <div class="dog-card-content">
+                    <h3>ماكس</h3>
+                    <p><strong>النوع:</strong> ذكر - 3 سنوات - جولدن ريتريفر</p>
+                    <p><strong>الشخصية:</strong> ودود ومخلص، يحتاج حديقة</p>
+                    <p><strong>متواجد في:</strong> فرع جزيرة هونغ كونغ</p>
+                    <a href="contact.html" class="btn btn-adopt" style="width: 100%; text-align: center; margin-top: 1rem;">استفسر عن ماكس</a>
+                </div>
+            </div>
+            
+            <!-- كلب 3 -->
+            <div class="dog-card">
+                <img src="images/بيغل للتبني.webp" 
+                     alt="بيلي - بيغل للتبني في هونغ كونغ" 
+                     loading="lazy" 
+                     width="300" 
+                     height="250"
+                     decoding="async">
+                <div class="dog-card-content">
+                    <h3>بيلي</h3>
+                    <p><strong>النوع:</strong> ذكر - سنة - بيغل</p>
+                    <p><strong>الشخصية:</strong> نشيط ومرح، مناسب للعائلات</p>
+                    <p><strong>متواجد في:</strong> فرع تسوين وان</p>
+                    <a href="contact.html" class="btn btn-adopt" style="width: 100%; text-align: center; margin-top: 1rem;">استفسر عن بيلي</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- زر عرض جميع الكلاب -->
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="available-dogs.html" class="btn-view-all">عرض جميع الكلاب المتاحة</a>
+        </div>
+    </section>
+
+    <!-- قسم الأسئلة الشائعة -->
+    <section style="padding: 3rem 5%; background-color: #F5F5F5;">
+        <h2 class="section-title">أسئلة شائعة عن التبني</h2>
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div class="faq-item">
+                <h3 style="color: #8B5A2B;">هل هناك رسوم للتبني؟</h3>
+                <p style="color: #4A4A4A;">نعم، هناك رسوم رمزية تغطي تكاليف التطعيمات والفحص البيطري والرعاية التي تلقاها الكلب في Loving Homes.</p>
+            </div>
+            <div class="faq-item">
+                <h3 style="color: #8B5A2B;">هل يمكنني زيارة الكلب قبل التبني؟</h3>
+                <p style="color: #4A4A4A;">بالتأكيد! نشجع جميع العائلات على زيارة الكلب في فندق Loving Homes والتعرف عليه شخصياً.</p>
+            </div>
+            <div class="faq-item">
+                <h3 style="color: #8B5A2B;">ماذا أحتاج لتجهيز قبل التبني؟</h3>
+                <p style="color: #4A4A4A;">سنزودك بقائمة كاملة بالمستلزمات الضرورية. كما نقدم خصم 20% في متجر Loving Homes للمتبنين الجدد.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- شريط سريع -->
+    <section style="padding: 2rem 5%; text-align: center;">
+        <p style="font-size: 1.2rem; color: #4A4A4A;">للاستفسار السريع عن التبني: <strong style="color: #8B5A2B; font-size: 1.5rem;">+852 1234 5678</strong></p>
+    </section>
+
+    <!-- قائمة إمكانية الوصول المدمجة -->
+    <div class="accessibility-menu">
+        <button class="accessibility-toggle" id="accessibilityToggle" aria-label="قائمة إمكانية الوصول">
+            <span class="toggle-text">إمكانية الوصول</span>
+            <span class="toggle-arrow">▼</span>
+        </button>
+        
+        <div class="accessibility-options" id="accessibilityOptions">
+            <button class="accessibility-btn" id="highContrast" aria-label="تفعيل التباين العالي">
+                <span class="btn-text">تباين عالي</span>
+            </button>
+            <button class="accessibility-btn" id="increaseText" aria-label="تكبير النص">
+                <span class="btn-text">تكبير النص</span>
+            </button>
+            <button class="accessibility-btn" id="decreaseText" aria-label="تصغير النص">
+                <span class="btn-text">تصغير النص</span>
+            </button>
+            <button class="accessibility-btn" id="resetSettings" aria-label="إعادة ضبط الإعدادات">
+                <span class="btn-text">إعادة ضبط</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- التذييل -->
+    <footer>
+        <p>© 2026 Loving Homes Dog Hotel - جميع الحقوق محفوظة</p>
+        <p>هونغ كونغ | هاتف: +852 1234 5678 | البريد: info@lovinghomes.hk</p>
+    </footer>
+    
+    <script src="main.js" defer></script>
+    <script>
+        // قائمة إمكانية الوصول (نفس الكود الموجود في الصفحة الرئيسية)
+        (function() {
+            const toggle = document.getElementById('accessibilityToggle');
+            const options = document.getElementById('accessibilityOptions');
+            const highContrastBtn = document.getElementById('highContrast');
+            const increaseTextBtn = document.getElementById('increaseText');
+            const decreaseTextBtn = document.getElementById('decreaseText');
+            const resetBtn = document.getElementById('resetSettings');
+            
+            let textSize = 100;
+            
+            if (toggle) {
+                toggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    requestAnimationFrame(() => {
+                        options.classList.toggle('show');
+                        const arrow = this.querySelector('.toggle-arrow');
+                        arrow.innerHTML = options.classList.contains('show') ? '▲' : '▼';
+                    });
+                });
+            }
+            
+            document.addEventListener('click', function(event) {
+                if (options && options.classList.contains('show')) {
+                    if (!options.contains(event.target) && !toggle.contains(event.target)) {
+                        options.classList.remove('show');
+                        const arrow = toggle.querySelector('.toggle-arrow');
+                        arrow.innerHTML = '▼';
+                    }
+                }
+            });
+            
+            if (highContrastBtn) {
+                highContrastBtn.addEventListener('click', function() {
+                    document.body.classList.toggle('high-contrast');
+                    localStorage.setItem('highContrast', document.body.classList.contains('high-contrast'));
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (increaseTextBtn) {
+                increaseTextBtn.addEventListener('click', function() {
+                    if (textSize < 150) {
+                        textSize += 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (decreaseTextBtn) {
+                decreaseTextBtn.addEventListener('click', function() {
+                    if (textSize > 70) {
+                        textSize -= 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (resetBtn) {
+                resetBtn.addEventListener('click', function() {
+                    textSize = 100;
+                    document.documentElement.style.fontSize = '';
+                    document.body.classList.remove('high-contrast');
+                    localStorage.removeItem('highContrast');
+                    localStorage.removeItem('textSize');
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            function loadSavedSettings() {
+                if (localStorage.getItem('highContrast') === 'true') {
+                    document.body.classList.add('high-contrast');
+                }
+                
+                const savedTextSize = localStorage.getItem('textSize');
+                if (savedTextSize) {
+                    textSize = parseInt(savedTextSize);
+                    document.documentElement.style.fontSize = textSize + '%';
+                }
+            }
+            
+            window.addEventListener('load', loadSavedSettings);
+        })();
+    </script>
+</body>
+</html>

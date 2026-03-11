@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    
+    <!-- تحسين محركات البحث SEO -->
+    <meta name="description" content="Loving Homes Dog Hotel - أفضل فندق ورعاية للكلاب في هونغ كونغ. نقدم خدمات فندقية فاخرة، تبني كلاب، تدريب، عناية صحية واستشارات بيطرية.">
+    <meta name="keywords" content="فندق كلاب, رعاية كلاب, هونغ كونغ, تربية كلاب, Loving Homes, فندق حيوانات أليفة, تبني كلاب, تدريب كلاب, عناية بالكلاب">
+    <meta name="author" content="Loving Homes Dog Hotel">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#8B5A2B">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Loving Homes Dog Hotel - فندق ورعاية الكلاب في هونغ كونغ">
+    <meta property="og:description" content="فندق متكامل لرعاية كلابك - إقامة فندقية فاخرة، تبني، تدريب، ورعاية صحية">
+    <meta property="og:image" content="images/logo.png">
+    <meta property="og:url" content="https://www.lovinghomes.hk">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Loving Homes Dog Hotel">
+    <meta name="twitter:description" content="أفضل فندق للكلاب في هونغ كونغ">
+    <meta name="twitter:image" content="images/logo.png">
+    
+    <title>Loving Homes Dog Hotel - أفضل فندق ورعاية للكلاب في هونغ كونغ</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* تنسيقات إضافية محسنة للصفحة الرئيسية */
+        .hero {
+            min-height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .service-item {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            background: #FFFFFF;
+            border-radius: 10px;
+            border: 1px solid #E0E0E0;
+            transition: all 0.3s ease;
+            will-change: transform;
+        }
+        
+        .service-item:hover {
+            transform: translateY(-5px);
+            border-color: #8B5A2B;
+            box-shadow: 0 8px 20px rgba(139, 90, 43, 0.1);
+        }
+        
+        .service-item h3 {
+            color: #8B5A2B;
+            margin-bottom: 1rem;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #8B5A2B;
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                min-height: 50vh;
+            }
+            
+            .stat-number {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero {
+                min-height: 40vh;
+            }
+            
+            .stat-number {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- شريط التنقل المحسن -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.webp" alt="شعار Loving Homes Dog Hotel" loading="eager" width="50" height="50" decoding="async">
+            <span>Loving Homes Dog Hotel</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">الرئيسية</a></li>
+            <li><a href="adopt.html">تبني كلاب</a></li>
+            <li><a href="available-dogs.html">الكلاب المتاحة</a></li>
+            <li><a href="care.html">العناية بالكلاب</a></li>
+            <li><a href="nutrition-tips.html">نصائح التغذية</a></li>
+            <li><a href="training.html">التدريب</a></li>
+            <li><a href="services.html">الخدمات</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </nav>
+
+    <!-- قسم البطل المحسن -->
+    <section class="hero">
+        <h1>مرحباً بكم في Loving Homes Dog Hotel</h1>
+        <p>فندق متكامل لرعاية كلابك في هونغ كونغ - رعاية فندقية فاخرة لكلبك</p>
+        <a href="services.html" class="btn">اكتشف خدماتنا</a>
+    </section>
+
+    <!-- قسم الكلاب المتاحة للتبني مع صور محسنة -->
+    <section style="padding: 2rem 5%;">
+        <h2 style="text-align: center;">الكلاب المتوفرة لدينا</h2>
+        <div class="dog-cards">
+            <!-- بطاقة كلب 1 مع تحسينات الصور -->
+            <div class="dog-card">
+                <img src="images/جيرمن.webp" 
+                     alt="بيق بوس - كلب جيرمن للتبني في هونغ كونغ" 
+                     loading="lazy" 
+                     width="300" 
+                     height="250"
+                     decoding="async">
+                <div class="dog-card-content">
+                    <h3>بيق بوس</h3>
+                    <p><strong>العمر:</strong> سنتان</p>
+                    <p><strong>السلالة:</strong> جيرمن</p>
+                    <p><strong>الوصف:</strong> لطيف ومرح، قوي في المساعدة والأمان</p>
+                    <a href="contact.html" class="btn" style="width: 100%; text-align: center;">استفسر عن التبني</a>
+                </div>
+            </div>
+            
+            <!-- بطاقة كلب 2 -->
+            <div class="dog-card">
+                <img src="images/جولدن ريتريفر.webp" 
+                     alt="ماكس - جولدن ريتريفر للتبني في هونغ كونغ" 
+                     loading="lazy" 
+                     width="300" 
+                     height="250"
+                     decoding="async">
+                <div class="dog-card-content">
+                    <h3>ماكس</h3>
+                    <p><strong>العمر:</strong> 3 سنوات</p>
+                    <p><strong>السلالة:</strong> جولدن ريتريفر</p>
+                    <p><strong>الوصف:</strong> ودود ومخلص، يحتاج إلى حديقة واسعة</p>
+                    <a href="contact.html" class="btn" style="width: 100%; text-align: center;">استفسر عن التبني</a>
+                </div>
+            </div>
+            
+            <!-- بطاقة كلب 3 -->
+            <div class="dog-card">
+                <img src="images/بيغل.webp" 
+                     alt="بيلي - بيغل للتبني في هونغ كونغ" 
+                     loading="lazy" 
+                     width="300" 
+                     height="250"
+                     decoding="async">
+                <div class="dog-card-content">
+                    <h3>بيلي</h3>
+                    <p><strong>العمر:</strong> سنة</p>
+                    <p><strong>السلالة:</strong> بيغل</p>
+                    <p><strong>الوصف:</strong> نشيط ومرح، مناسب للعائلات</p>
+                    <a href="contact.html" class="btn" style="width: 100%; text-align: center;">استفسر عن التبني</a>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="available-dogs.html" class="btn">عرض جميع الكلاب</a>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات الفندقية -->
+    <section style="background-color: #F5F5F5; padding: 3rem 5%; margin: 2rem 0;">
+        <h2 style="text-align: center;">خدماتنا الفندقية</h2>
+        <div class="services-grid">
+            <div class="service-item">
+                <h3>إقامة فندقية</h3>
+                <p>غرف فاخرة ومكيفة لكلبك مع رعاية 24/7</p>
+            </div>
+            <div class="service-item">
+                <h3>تغذية متوازنة</h3>
+                <p>وجبات محضرة تحت إشراف أخصائي تغذية</p>
+            </div>
+            <div class="service-item">
+                <h3>أنشطة وترفيه</h3>
+                <p>ألعاب وأنشطة يومية مع مشرفين متخصصين</p>
+            </div>
+            <div class="service-item">
+                <h3>رعاية بيطرية</h3>
+                <p>استشارات بيطرية مجانية وخدمات طوارئ</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإحصائيات السريعة -->
+    <section style="padding: 2rem 5%; text-align: center;">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <p>كلب تمت رعايته</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">150+</div>
+                <p>كلب تم تبنيه</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10+</div>
+                <p>سنوات خبرة</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">4</div>
+                <p>فروع في هونغ كونغ</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- دعوة للتواصل -->
+    <section style="background: linear-gradient(135deg, #8B5A2B, #C19A6B); padding: 3rem 5%; text-align: center; color: #F8F4EC;">
+        <h2 style="color: #F8F4EC; font-size: 2rem;">استفسر الآن عن خدماتنا</h2>
+        <p style="font-size: 1.2rem; margin: 1rem 0;">فريقنا جاهز للإجابة عن جميع أسئلتك</p>
+        <a href="contact.html" class="btn" style="background-color: #F8F4EC; color: #8B5A2B;">تواصل معنا</a>
+    </section>
+
+    <!-- قائمة إمكانية الوصول المدمجة -->
+    <div class="accessibility-menu">
+        <button class="accessibility-toggle" id="accessibilityToggle" aria-label="قائمة إمكانية الوصول">
+            <span class="toggle-text">إمكانية الوصول</span>
+            <span class="toggle-arrow">▼</span>
+        </button>
+        
+        <div class="accessibility-options" id="accessibilityOptions">
+            <button class="accessibility-btn" id="highContrast" aria-label="تفعيل التباين العالي">
+                <span class="btn-text">تباين عالي</span>
+            </button>
+            <button class="accessibility-btn" id="increaseText" aria-label="تكبير النص">
+                <span class="btn-text">تكبير النص</span>
+            </button>
+            <button class="accessibility-btn" id="decreaseText" aria-label="تصغير النص">
+                <span class="btn-text">تصغير النص</span>
+            </button>
+            <button class="accessibility-btn" id="resetSettings" aria-label="إعادة ضبط الإعدادات">
+                <span class="btn-text">إعادة ضبط</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- التذييل -->
+    <footer>
+        <p>© 2026 Loving Homes Dog Hotel - جميع الحقوق محفوظة</p>
+        <p>هونغ كونغ | هاتف: +852 1234 5678 | البريد: info@lovinghomes.hk</p>
+    </footer>
+
+    <script src="main.js" defer></script>
+    <script>
+        // قائمة إمكانية الوصول المحسنة
+        (function() {
+            const toggle = document.getElementById('accessibilityToggle');
+            const options = document.getElementById('accessibilityOptions');
+            const highContrastBtn = document.getElementById('highContrast');
+            const increaseTextBtn = document.getElementById('increaseText');
+            const decreaseTextBtn = document.getElementById('decreaseText');
+            const resetBtn = document.getElementById('resetSettings');
+            
+            let textSize = 100;
+            
+            if (toggle) {
+                toggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    requestAnimationFrame(() => {
+                        options.classList.toggle('show');
+                        const arrow = this.querySelector('.toggle-arrow');
+                        arrow.innerHTML = options.classList.contains('show') ? '▲' : '▼';
+                    });
+                });
+            }
+            
+            document.addEventListener('click', function(event) {
+                if (options && options.classList.contains('show')) {
+                    if (!options.contains(event.target) && !toggle.contains(event.target)) {
+                        options.classList.remove('show');
+                        const arrow = toggle.querySelector('.toggle-arrow');
+                        arrow.innerHTML = '▼';
+                    }
+                }
+            });
+            
+            if (highContrastBtn) {
+                highContrastBtn.addEventListener('click', function() {
+                    document.body.classList.toggle('high-contrast');
+                    localStorage.setItem('highContrast', document.body.classList.contains('high-contrast'));
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (increaseTextBtn) {
+                increaseTextBtn.addEventListener('click', function() {
+                    if (textSize < 150) {
+                        textSize += 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (decreaseTextBtn) {
+                decreaseTextBtn.addEventListener('click', function() {
+                    if (textSize > 70) {
+                        textSize -= 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (resetBtn) {
+                resetBtn.addEventListener('click', function() {
+                    textSize = 100;
+                    document.documentElement.style.fontSize = '';
+                    document.body.classList.remove('high-contrast');
+                    localStorage.removeItem('highContrast');
+                    localStorage.removeItem('textSize');
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            function loadSavedSettings() {
+                if (localStorage.getItem('highContrast') === 'true') {
+                    document.body.classList.add('high-contrast');
+                }
+                
+                const savedTextSize = localStorage.getItem('textSize');
+                if (savedTextSize) {
+                    textSize = parseInt(savedTextSize);
+                    document.documentElement.style.fontSize = textSize + '%';
+                }
+            }
+            
+            window.addEventListener('load', loadSavedSettings);
+        })();
+    </script>
+</body>
+</html>

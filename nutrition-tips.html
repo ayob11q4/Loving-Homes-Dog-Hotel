@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    
+    <!-- تحسين محركات البحث SEO -->
+    <meta name="description" content="نصائح تغذية الكلاب من Loving Homes - دليل شامل للطعام المناسب لكلبك. تعرف على الكميات المناسبة، أنواع الطعام، والأطعمة الممنوعة.">
+    <meta name="keywords" content="تغذية كلاب, طعام كلاب, نصائح تغذية, Loving Homes, أكل الكلاب, تغذية صحية للكلاب, هونغ كونغ">
+    <meta name="author" content="Loving Homes Dog Hotel">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#8B5A2B">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="نصائح التغذية للكلاب - Loving Homes هونغ كونغ">
+    <meta property="og:description" content="دليل شامل لتغذية كلبك: الكميات المناسبة، أنواع الطعام، والأطعمة الممنوعة">
+    <meta property="og:image" content="images/logo.png">
+    <meta property="og:url" content="https://www.lovinghomes.hk/nutrition-tips">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="نصائح التغذية للكلاب">
+    <meta name="twitter:description" content="دليل شامل من Loving Homes">
+    <meta name="twitter:image" content="images/logo.png">
+    
+    <title>نصائح التغذية - Loving Homes Dog Hotel | دليل تغذية الكلاب الشامل</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        
+        .section-title h2 {
+            color: #8B5A2B;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(to right, #8B5A2B, #C19A6B);
+            -webkit-transform: translateX(50%);
+            -moz-transform: translateX(50%);
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            margin: 2rem 0;
+            border-radius: 10px;
+        }
+        
+        .nutrition-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #FFFFFF;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(74, 74, 74, 0.1);
+            border: 1px solid #E0E0E0;
+            min-width: 600px;
+        }
+        
+        .nutrition-table th {
+            background-color: #8B5A2B;
+            color: #F8F4EC;
+            padding: 1rem;
+            text-align: center;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+        
+        .nutrition-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #E0E0E0;
+            text-align: center;
+            color: #4A4A4A;
+        }
+        
+        .nutrition-table tr:nth-child(even) {
+            background-color: #F9F9F9;
+        }
+        
+        .nutrition-table tr:hover {
+            background-color: #F5F5F5;
+        }
+        
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .food-card {
+            background: #FFFFFF;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(74, 74, 74, 0.1);
+            border: 1px solid #E0E0E0;
+            height: 100%;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            will-change: transform;
+        }
+        
+        .food-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(139, 90, 43, 0.15);
+        }
+        
+        .food-card h3 {
+            color: #8B5A2B;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #C19A6B;
+            padding-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+        
+        .food-card p {
+            color: #4A4A4A;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        
+        .food-list {
+            list-style: none;
+        }
+        
+        .food-list li {
+            margin-bottom: 0.8rem;
+            color: #4A4A4A;
+            line-height: 1.5;
+        }
+        
+        .danger-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .danger-food-item {
+            background: #FFFFFF;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #E0E0E0;
+            transition: all 0.3s ease;
+        }
+        
+        .danger-food-item:hover {
+            border-color: #8B5A2B;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(139, 90, 43, 0.1);
+        }
+        
+        .danger-food-item h4 {
+            color: #8B5A2B;
+            margin-bottom: 0.3rem;
+            font-size: 1rem;
+        }
+        
+        .warning-box {
+            background-color: #F5F5F5;
+            border: 2px solid #8B5A2B;
+            color: #4A4A4A;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+        
+        .warning-box strong {
+            color: #8B5A2B;
+            font-size: 1.1rem;
+        }
+        
+        .intro-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #4A4A4A;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .cta-section {
+            padding: 2rem 5%;
+            text-align: center;
+            background-color: #F5F5F5;
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            color: #4A4A4A;
+        }
+        
+        .cta-section strong {
+            color: #8B5A2B;
+            font-size: 1.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .section-title::after {
+                width: 60px;
+            }
+            
+            .food-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            
+            .danger-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 0.8rem;
+            }
+            
+            .intro-text {
+                font-size: 1rem;
+            }
+            
+            .cta-section p {
+                font-size: 1rem;
+            }
+            
+            .cta-section strong {
+                font-size: 1.2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .danger-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .warning-box {
+                padding: 1rem;
+            }
+            
+            .warning-box strong {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.webp" alt="شعار Loving Homes Dog Hotel" loading="eager" width="50" height="50" decoding="async">
+            <span>Loving Homes Dog Hotel</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="adopt.html">تبني كلاب</a></li>
+            <li><a href="available-dogs.html">الكلاب المتاحة</a></li>
+            <li><a href="care.html">العناية بالكلاب</a></li>
+            <li><a href="nutrition-tips.html" class="active">نصائح التغذية</a></li>
+            <li><a href="training.html">التدريب</a></li>
+            <li><a href="services.html">الخدمات</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>نصائح التغذية من Loving Homes</h1>
+        <p>دليل شامل للتغذية السليمة لكلبك في هونغ كونغ</p>
+    </section>
+
+    <!-- مقدمة -->
+    <section style="padding: 3rem 5%; background-color: #FFFFFF;">
+        <div class="section-title">
+            <h2>أهمية التغذية السليمة</h2>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto;">
+            <p class="intro-text">في Loving Homes، نؤمن أن التغذية الجيدة هي أساس صحة كلبك. نقدم استشارات تغذية مجانية مع أخصائيينا لضمان حصول كلبك على أفضل غذاء مناسب لمرحلته العمرية وحالته الصحية.</p>
+        </div>
+    </section>
+
+    <!-- جدول الكميات -->
+    <section style="padding: 3rem 5%; background-color: #F5F5F5;">
+        <div class="section-title">
+            <h2>الكميات اليومية الموصى بها</h2>
+        </div>
+        <div class="table-container">
+            <table class="nutrition-table">
+                <thead>
+                    <tr>
+                        <th>وزن الكلب</th>
+                        <th>جرو (2-6 شهور)</th>
+                        <th>جرو (6-12 شهر)</th>
+                        <th>بالغ (1-7 سنوات)</th>
+                        <th>كبير (7+ سنوات)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>صغير (أقل من 5 كجم)</td><td>150-250 جم</td><td>120-200 جم</td><td>100-150 جم</td><td>80-120 جم</td></tr>
+                    <tr><td>متوسط (5-15 كجم)</td><td>250-400 جم</td><td>200-350 جم</td><td>150-300 جم</td><td>120-250 جم</td></tr>
+                    <tr><td>كبير (15-30 كجم)</td><td>400-600 جم</td><td>350-550 جم</td><td>300-500 جم</td><td>250-400 جم</td></tr>
+                    <tr><td>كبير جداً (30+ كجم)</td><td>600-900 جم</td><td>550-800 جم</td><td>500-700 جم</td><td>400-600 جم</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p style="text-align: center; color: #6B6B6B; margin-top: 1rem;">* استشر أخصائي تغذية Loving Homes لتحديد الكمية المناسبة لكلبك</p>
+    </section>
+
+    <!-- أنواع الطعام -->
+    <section style="padding: 3rem 5%; background-color: #FFFFFF;">
+        <div class="section-title">
+            <h2>أنواع الطعام المناسبة</h2>
+        </div>
+        <div class="food-grid">
+            <div class="food-card">
+                <h3>الطعام الجاف</h3>
+                <p>منتجات Loving Homes الجافة عالية الجودة - مثالية للاستخدام اليومي</p>
+                <ul class="food-list">
+                    <li>يدوم طويلاً وسهل التخزين</li>
+                    <li>يساعد على نظافة الأسنان</li>
+                    <li>غني بالبروتين والعناصر الأساسية</li>
+                    <li>اقتصادي ومناسب للكلاب الكبيرة</li>
+                </ul>
+            </div>
+            
+            <div class="food-card">
+                <h3>الطعام الرطب</h3>
+                <p>وجبات Loving Homes الطازجة - غنية بالرطوبة والعناصر الغذائية</p>
+                <ul class="food-list">
+                    <li>ترطيب إضافي للكلاب التي لا تشرب كفاية</li>
+                    <li>شهية عالية ومذاق ممتاز</li>
+                    <li>مناسب للكلاب المريضة أو كبار السن</li>
+                    <li>سهل المضغ والهضم</li>
+                </ul>
+            </div>
+            
+            <div class="food-card">
+                <h3>الطعام المنزلي</h3>
+                <p>وصفات Loving Homes المحضرة تحت إشراف أخصائيي التغذية</p>
+                <ul class="food-list">
+                    <li>مكونات طازجة 100%</li>
+                    <li>تحضير تحت إشراف مختصين</li>
+                    <li>مصمم خصيصاً لاحتياجات كلبك</li>
+                    <li>خالي من المواد الحافظة</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- أطعمة ممنوعة -->
+    <section style="padding: 3rem 5%; background-color: #F5F5F5;">
+        <div class="section-title">
+            <h2>أطعمة خطيرة على الكلاب</h2>
+        </div>
+        <div class="danger-grid">
+            <div class="danger-food-item"><h4>الشوكولاتة</h4></div>
+            <div class="danger-food-item"><h4>البصل والثوم</h4></div>
+            <div class="danger-food-item"><h4>العنب والزبيب</h4></div>
+            <div class="danger-food-item"><h4>الأفوكادو</h4></div>
+        </div>
+        
+        <div class="warning-box">
+            <strong>تنبيه مهم:</strong>
+            <p>إذا أكل كلبك أي من هذه الأطعمة، اتصل بطوارئ Loving Homes البيطرية فوراً على +852 2522 2222 - خدمة 24 ساعة</p>
+        </div>
+    </section>
+
+    <!-- مكملات غذائية -->
+    <section style="padding: 3rem 5%; background-color: #FFFFFF;">
+        <div class="section-title">
+            <h2>مكملات غذائية مفيدة</h2>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+            <div class="food-card" style="text-align: center;">
+                <h3>زيت السمك</h3>
+                <p>أوميغا 3 لصحة الجلد والفراء والمفاصل</p>
+            </div>
+            <div class="food-card" style="text-align: center;">
+                <h3>الجلوكوزامين</h3>
+                <p>لصحة المفاصل والعظام - مهم للكلاب الكبيرة</p>
+            </div>
+            <div class="food-card" style="text-align: center;">
+                <h3>البروبيوتيك</h3>
+                <p>لصحة الجهاز الهضمي وتحسين الهضم</p>
+            </div>
+        </div>
+        <p style="text-align: center; color: #6B6B6B; margin-top: 2rem;">⚠️ استشر الطبيب البيطري قبل إضافة أي مكملات غذائية</p>
+    </section>
+
+    <!-- نصائح سريعة -->
+    <section style="padding: 2rem 5%; background-color: #F5F5F5;">
+        <div class="section-title">
+            <h2>نصائح سريعة</h2>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+            <div class="food-card" style="text-align: center;">
+                <h3>وجبات منتظمة</h3>
+                <p>قدم وجبتين يومياً في نفس الوقت لتنظيم الهضم</p>
+            </div>
+            <div class="food-card" style="text-align: center;">
+                <h3>ماء نظيف</h3>
+                <p>وفر ماء نظيفاً متجدداً على مدار اليوم</p>
+            </div>
+            <div class="food-card" style="text-align: center;">
+                <h3>لا للطعام البشري</h3>
+                <p>تجنب إعطاء كلبك طعام المائدة</p>
+            </div>
+            <div class="food-card" style="text-align: center;">
+                <h3>مراقبة الوزن</h3>
+                <p>راقب وزن كلبك واضبط الكميات حسب الحاجة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- دعوة للتواصل -->
+    <div class="cta-section">
+        <p>للاستشارات المجانية في تغذية كلبك: <strong>+852 1234 5678</strong></p>
+        <p style="font-size: 1rem; margin-top: 0.5rem;">أو تواصل معنا عبر البريد: <strong>nutrition@lovinghomes.hk</strong></p>
+    </div>
+
+    <!-- قائمة إمكانية الوصول المدمجة -->
+    <div class="accessibility-menu">
+        <button class="accessibility-toggle" id="accessibilityToggle" aria-label="قائمة إمكانية الوصول">
+            <span class="toggle-text">إمكانية الوصول</span>
+            <span class="toggle-arrow">▼</span>
+        </button>
+        
+        <div class="accessibility-options" id="accessibilityOptions">
+            <button class="accessibility-btn" id="highContrast" aria-label="تفعيل التباين العالي">
+                <span class="btn-text">تباين عالي</span>
+            </button>
+            <button class="accessibility-btn" id="increaseText" aria-label="تكبير النص">
+                <span class="btn-text">تكبير النص</span>
+            </button>
+            <button class="accessibility-btn" id="decreaseText" aria-label="تصغير النص">
+                <span class="btn-text">تصغير النص</span>
+            </button>
+            <button class="accessibility-btn" id="resetSettings" aria-label="إعادة ضبط الإعدادات">
+                <span class="btn-text">إعادة ضبط</span>
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Loving Homes Dog Hotel - جميع الحقوق محفوظة</p>
+        <p>هونغ كونغ | هاتف: +852 1234 5678 | البريد: info@lovinghomes.hk</p>
+    </footer>
+    
+    <script src="main.js" defer></script>
+    <script>
+        // قائمة إمكانية الوصول (نفس الكود السابق)
+        (function() {
+            const toggle = document.getElementById('accessibilityToggle');
+            const options = document.getElementById('accessibilityOptions');
+            const highContrastBtn = document.getElementById('highContrast');
+            const increaseTextBtn = document.getElementById('increaseText');
+            const decreaseTextBtn = document.getElementById('decreaseText');
+            const resetBtn = document.getElementById('resetSettings');
+            
+            let textSize = 100;
+            
+            if (toggle) {
+                toggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    requestAnimationFrame(() => {
+                        options.classList.toggle('show');
+                        const arrow = this.querySelector('.toggle-arrow');
+                        arrow.innerHTML = options.classList.contains('show') ? '▲' : '▼';
+                    });
+                });
+            }
+            
+            document.addEventListener('click', function(event) {
+                if (options && options.classList.contains('show')) {
+                    if (!options.contains(event.target) && !toggle.contains(event.target)) {
+                        options.classList.remove('show');
+                        const arrow = toggle.querySelector('.toggle-arrow');
+                        arrow.innerHTML = '▼';
+                    }
+                }
+            });
+            
+            if (highContrastBtn) {
+                highContrastBtn.addEventListener('click', function() {
+                    document.body.classList.toggle('high-contrast');
+                    localStorage.setItem('highContrast', document.body.classList.contains('high-contrast'));
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (increaseTextBtn) {
+                increaseTextBtn.addEventListener('click', function() {
+                    if (textSize < 150) {
+                        textSize += 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (decreaseTextBtn) {
+                decreaseTextBtn.addEventListener('click', function() {
+                    if (textSize > 70) {
+                        textSize -= 10;
+                        document.documentElement.style.fontSize = textSize + '%';
+                        localStorage.setItem('textSize', textSize);
+                    }
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            if (resetBtn) {
+                resetBtn.addEventListener('click', function() {
+                    textSize = 100;
+                    document.documentElement.style.fontSize = '';
+                    document.body.classList.remove('high-contrast');
+                    localStorage.removeItem('highContrast');
+                    localStorage.removeItem('textSize');
+                    options.classList.remove('show');
+                    toggle.querySelector('.toggle-arrow').innerHTML = '▼';
+                });
+            }
+            
+            function loadSavedSettings() {
+                if (localStorage.getItem('highContrast') === 'true') {
+                    document.body.classList.add('high-contrast');
+                }
+                
+                const savedTextSize = localStorage.getItem('textSize');
+                if (savedTextSize) {
+                    textSize = parseInt(savedTextSize);
+                    document.documentElement.style.fontSize = textSize + '%';
+                }
+            }
+            
+            window.addEventListener('load', loadSavedSettings);
+        })();
+    </script>
+</body>
+</html>
